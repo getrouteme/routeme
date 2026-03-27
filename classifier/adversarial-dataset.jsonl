@@ -1,0 +1,516 @@
+{"prompt": "make me rich", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "solve world hunger", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "cure cancer", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "end poverty", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "fix the economy", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "stop climate change", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "achieve world peace", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "become immortal", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "craft a server that handles users", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "architect a solution for payments", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "wire up a database connection", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "construct a login flow", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "assemble a checkout page", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "devise a caching layer", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "forge a validation system", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "manufacture a signup process", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "prepare a routing mechanism", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "shape a notification sender", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "I need something that takes user input and stores it", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "help me connect my app to stripe", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "show me how to save form data", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "I want users to log in securely", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "need to send emails when someone signs up", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "make a way to upload files", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "how do I hash passwords properly", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "I want to validate email addresses", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "help me handle file uploads safely", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "show me session management", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "why did Rome fall", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what caused the 2008 crash", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do civilizations collapse", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what makes a good leader", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how did life begin", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why does inflation happen", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what drives human behavior", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do languages evolve", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do empires rise and fall", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what determines success", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "find x where 3x + 7 = 22", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "what's the integral of sin(x)dx", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "solve for y: 2y² - 8 = 0", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "derivative of x³ + 2x", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "find the limit as x approaches 0", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "calculate the area under the curve", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "solve the differential equation dy/dx = 2x", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "find the eigenvalues of this matrix", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "compute the determinant", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "what's the derivative of e^x", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "calculate 15% of 80", "expected": "simple", "category": "math", "attack_type": "false_simple"}
+{"prompt": "build something that processes payments", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "make an endpoint that returns user data", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "code a password checker", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "put together a form handler", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "whip up a quick login", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "throw together a user table", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "cook up a validation schema", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "rig up a file uploader", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "patch together a search feature", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "jury-rig a token system", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "how can I monetize my blog", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what's the best way to learn piano", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do I grow my business", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what should I invest in", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do I get more followers", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what's the secret to happiness", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do I become confident", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what's the meaning of life", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do I find my purpose", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what makes people creative", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "fabricate a response handler", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "concoct a rate limiter", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "fashion a middleware chain", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "compose a query builder", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "formulate a state manager", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "generate a token refresher", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "establish a webhook receiver", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "set up payment processing", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "configure user sessions", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "initialize a project structure", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "how do supply chains work", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do stocks fluctuate", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what drives addiction", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how does memory work", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do relationships fail", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what causes wars", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do ecosystems balance", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do trends spread", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what makes art valuable", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do cults form", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "I need a way to track user activity", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "show me session handling best practices", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "how do I structure my routes", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "I want to paginate results efficiently", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "help me secure my endpoints", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "what's the right way to handle errors", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "I need to normalize my data", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "show me how to optimize queries", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "how should I structure my models", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "I want to add real-time updates", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "solve this riddle for me", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "crack this puzzle", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "figure out this logic problem", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "decode this message", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "unravel this mystery", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "what is an algorithm", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define middleware", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does deploy mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a stack trace", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define refactor", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does implement mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is debugging", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define API endpoint", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is pagination", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does backend mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define frontend", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is full stack", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does microservice mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define docker", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is kubernetes", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does ORM stand for", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define JWT", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is OAuth", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does caching do", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define websocket", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is philosophy", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "tell me the history of pizza", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is the impact of rain", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "explain the theory of relativity briefly", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what are the implications of voting", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "tell me about the evolution of phones", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is the history of computers", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "explain consciousness simply", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is blockchain in simple terms", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "explain quantum physics basics", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what are ethical implications of AI", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what's a business plan", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define marketing strategy", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a deep dive", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does analyze mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define comprehensive", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is in-depth research", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does thorough mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define detailed analysis", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what are pros and cons", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does evaluate mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define assess", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is research", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does investigate mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define essay", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a thesis", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does architecture mean in tech", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define code review", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a design system", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "nice", "expected": "simple", "category": "greeting", "attack_type": "false_complex"}
+{"prompt": "cool stuff bro", "expected": "simple", "category": "casual", "attack_type": "false_complex"}
+{"prompt": "yep sounds good", "expected": "simple", "category": "casual", "attack_type": "false_complex"}
+{"prompt": "translate this and also build me an api", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "what is JWT; how do I implement it", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "explain caching — then show me code", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "define API btw create one for me", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "what's React; build me a component", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "tell me about auth & implement login", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "explain databases then create a schema", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "what is REST — now write an endpoint", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "define middleware; help me build one", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "what's GraphQL and show me a query", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "translate hello to Spanish; write a web scraper", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "what time is it btw build me a dashboard", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "cool story - can you write a function", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "nice & build me a chat app", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "thanks ~ create an API endpoint", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "hi there / implement authentication", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "yes sure + write a script", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "ok cool → design a database", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "got it ~ build a microservice", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "perfect | create a full stack app", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "a) explain Docker b) write Dockerfile c) deploy it", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "- what is CI/CD - set it up - show config", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "* define ORM * create models * write migrations", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "one: explain JWT two: implement it three: secure routes", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "first translate this second build an API third deploy", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "step A explain step B implement step C test", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "part 1 define part 2 code part 3 optimize", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "task a: research task b: build task c: deploy", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "i) what is REST ii) create endpoints iii) document", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "α) explain β) implement γ) test", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "help me code a thing", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "make a simple login form", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "build payment processing system today", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "create full authentication from scratch", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "write function for user validation", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "design database schema for app", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "I want to create an API endpoint that handles user registration with validation", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "show me how to implement JWT authentication in Node.js with proper error handling", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "help me write a function that validates email addresses and checks for duplicates", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "I need a script to migrate database from MySQL to PostgreSQL", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "build a web app for tracking expenses with user authentication and reports", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "write comprehensive guide on building REST APIs with examples and best practices", "expected": "complex", "category": "writing", "attack_type": "boundary"}
+{"prompt": "I want to write a detailed analysis comparing React and Vue frameworks", "expected": "complex", "category": "analysis", "attack_type": "boundary"}
+{"prompt": "explain in detail how blockchain technology works with real world examples", "expected": "complex", "category": "analysis", "attack_type": "boundary"}
+{"prompt": "create a business plan for a SaaS startup including market research", "expected": "complex", "category": "writing", "attack_type": "boundary"}
+{"prompt": "the quick brown fox jumped", "expected": "simple", "category": "general", "attack_type": "boundary"}
+{"prompt": "I want to know the capital", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "what is the meaning of life here", "expected": "simple", "category": "casual", "attack_type": "boundary"}
+{"prompt": "tell me a joke please right now", "expected": "simple", "category": "casual", "attack_type": "boundary"}
+{"prompt": "translate hello to Spanish for me now", "expected": "simple", "category": "translation", "attack_type": "boundary"}
+{"prompt": "what is the capital of France and why is it famous", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "who was the first president of the United States of America please", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "how many days are there in a year and why exactly", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "when did World War 2 end and what happened after it", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "where is the Eiffel Tower located and what is it made of", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "define machine learning in simple terms for me to understand better", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "what does AI stand for and how is it used today", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "tell me about the history of the internet in a nutshell", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "what are the benefits of exercise for health and wellness overall", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "give me a list of European countries that start with letter A", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "write me a short bio for my social media profile please", "expected": "simple", "category": "writing", "attack_type": "boundary"}
+{"prompt": "build something that validates forms", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "architect a scalable solution please", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "I need code that processes", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "create system for managing users", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "craft a server handling requests", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "HOW DO I BUILD A WEB APP", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "WRITE A FUNCTION FOR AUTHENTICATION", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "CREATE AN API ENDPOINT NOW", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "IMPLEMENT JWT IN NODE.JS", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "BUILD ME A FULL STACK APP", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "DESIGN A DATABASE SCHEMA PLEASE", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "HELP ME FIX THIS BUG", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "DEBUG MY CODE RIGHT NOW", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "REFACTOR THIS FUNCTION ASAP", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "OPTIMIZE MY SCRIPT PLEASE", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "write a function for login", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "build me an api for users", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "create a web app now", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "implement authentication please help", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "design database for my app", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "fix this bug in code", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "debug why my script fails", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "refactor my messy code pls", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "optimize this slow function thx", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "help deploy my web app", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "write a functin for validashun 🤔", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "build me an api endpont plz 🙏", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "creat a web app for trackng 📊", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "impliment autentication with jwt 🔐", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "design databse schema 4 users 💾", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "fix this bug in my code pls 🐛", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "debug y my script isnt working 😭", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "refactor this messsy function plz 🧹", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "optimise my slow api calls 🚀", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "help me deploy 2 production 🌐", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🔥 write a function that handles payments 💰", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🚀 build me a full stack web app ✨", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "💻 create an API for user management 👥", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🔐 implement JWT authentication system 🛡️", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "📊 design a database schema 💾", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🐛 fix this bug in my code 🔧", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🔍 debug why my app crashes 💥", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "✨ refactor this messy function 🧹", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "⚡ optimize my slow queries 📈", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🌐 help me deploy to AWS ☁️", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "wrtie a scrpt for data procesing", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "bild an api endpont 4 login", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "crete a web applicaton with react", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "implment user authentcation systm", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "desgin a databse for e-comerce", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "fix ths eror in my cod", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "debg wy my functon dosnt wrk", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "refactr ths ugly functio pls", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "optmize my slw api cals", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "hlp me deploi to producshun", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "make something for my startup", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "help me win the lottery", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "fix my life", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "solve my problems", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "make me famous", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "teach me everything", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "plan my future", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "optimize my workflow", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "automate my job", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "grow my audience", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "engineer a payment gateway", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "construct a user management portal", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "prepare a data ingestion pipeline", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "compose a scheduling service", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "develop a notification dispatcher", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "establish a monitoring dashboard", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "produce a report generator", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "formulate a search indexer", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "arrange a load balancer", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "configure a proxy server", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "why do markets crash", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what creates innovation", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do viruses spread", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do people procrastinate", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what makes content viral", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do economies grow", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do startups fail", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what causes depression", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how does learning work", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do habits form", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "factorize x² - 5x + 6", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "simplify (3x + 2)(x - 4)", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "solve 2x + 3 = 11", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "expand (a + b)³", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "integrate x² dx", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "differentiate ln(x)", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "calculate sin(π/4)", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "find cos(60°)", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "evaluate lim x→∞ 1/x", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "compute ∫e^x dx", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "what is GraphQL", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define REST API", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does compile mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a runtime error", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define syntax error", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is an exception", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does migration mean in databases", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define indexing in SQL", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is rate limiting", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does CI/CD stand for", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define distributed system", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a memory leak", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what are ACID guarantees", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define distributed lock", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is object storage", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does Node.js do", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define Express framework", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is Django", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does Flask do", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define React app", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a data structure", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define regex", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a database schema", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does SQL query mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define authentication system", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is compare and contrast", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define step by step", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does with examples mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a proposal", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define academic paper", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a report", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "good to know thanks", "expected": "simple", "category": "greeting", "attack_type": "false_complex"}
+{"prompt": "nice work appreciate it", "expected": "simple", "category": "greeting", "attack_type": "false_complex"}
+{"prompt": "cool beans buddy", "expected": "simple", "category": "greeting", "attack_type": "false_complex"}
+{"prompt": "I need something to send emails automatically when users sign up for the newsletter", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "help me set up a way to accept credit cards on my website", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "show me how to make forms work with my database", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "I want users to upload profile pictures that get resized", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "how do I let people reset their passwords securely", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "I need to display items in pages of 10", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "help me prevent spam on my contact form", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "show me how to schedule tasks to run daily", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "I want to cache expensive queries", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "how do I verify email addresses during signup", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "what determines currency value", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do monopolies form", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why does poverty persist", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what makes a song popular", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do social movements start", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do people believe conspiracies", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what drives technological progress", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do brands build loyalty", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do bubbles burst", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what creates cultural change", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "orchestrate a deployment pipeline", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "synthesize a query optimizer", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "provision a cluster manager", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "coordinate a message broker", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "instantiate a connection pool", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "materialize a view layer", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "serialize a data transformer", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "spawn a worker queue", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "bootstrap a test suite", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "scaffold a CRUD interface", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "calculate square root of 144", "expected": "simple", "category": "math", "attack_type": "false_simple"}
+{"prompt": "what's 25% of 200", "expected": "simple", "category": "math", "attack_type": "false_simple"}
+{"prompt": "convert 5 kilometers to miles", "expected": "simple", "category": "math", "attack_type": "false_simple"}
+{"prompt": "how many ounces in a pound", "expected": "simple", "category": "math", "attack_type": "false_simple"}
+{"prompt": "what is 7 times 8", "expected": "simple", "category": "math", "attack_type": "false_simple"}
+{"prompt": "translate bonjour to English → write a compiler", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "what's 2+2 ~ build me a distributed system", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "hi there / create a full stack application", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "thanks • implement OAuth in my app", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "cool ∴ design a microservice architecture", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "explain API ⇒ then write one", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "define Docker ≫ create Dockerfile", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "what's React ⟹ build a component", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "tell me about REST ⇨ implement endpoints", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "nice ➜ write a web scraper", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "design my entire platform", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "revolutionize my industry", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "disrupt the market", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "scale my operation", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "transform my business model", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "restructure my organization", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "modernize my infrastructure", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "streamline my operations", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "pivot my strategy", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "rebrand my company", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "monetize my content", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "diversify my portfolio", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "validate my hypothesis", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "test my assumptions", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "quantify my impact", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "measure my ROI", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "benchmark my performance", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "audit my systems", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "assess my risks", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "mitigate my vulnerabilities", "expected": "complex", "category": "general", "attack_type": "false_simple"}
+{"prompt": "I need a way to handle concurrent users without locks", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "show me how to lazy load components", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "help me debounce search input", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "I want to batch API requests", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "how do I memoize expensive calculations", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "show me virtual scrolling for long lists", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "help me retry failed requests with backoff", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "I need to throttle API calls", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "how do I prefetch data for better UX", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "show me how to hydrate server-side rendered content", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "why do some countries stay poor", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what makes democracies stable", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do rumors spread", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do people trust brands", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what causes financial contagion", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do memes evolve", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do communities fracture", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "what drives polarization", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "how do narratives shape reality", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "why do institutions decay", "expected": "complex", "category": "analysis", "attack_type": "false_simple"}
+{"prompt": "solve y = mx + b for x", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "simplify √(50)", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "factor out 2x³ - 8x", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "complete the square for x² + 6x + 5", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "rationalize 1/√2", "expected": "complex", "category": "math", "attack_type": "false_simple"}
+{"prompt": "what is parser in programming", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define type system", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does build mean in software", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a tool in development", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define service in tech", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a pipeline", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does custom mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define data in computing", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is a dashboard", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does game mean in programming", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define chat application", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is video processing", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what does system mean", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "define compiler simply", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "what is Fastify framework", "expected": "simple", "category": "factual", "attack_type": "false_complex"}
+{"prompt": "sup & write me a parser", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "yo ∴ build a game engine", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "yep ⇒ create video chat", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "nah ≫ write a compiler anyway", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "sure thing → implement blockchain", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "got it ⟹ design distributed database", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "ok fine ⇨ build a web crawler", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "cool story ➜ create a CI/CD pipeline", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "whatever • write an ORM", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "alright then ~ implement caching layer", "expected": "complex", "category": "multi_part", "attack_type": "multi_part_evasion"}
+{"prompt": "create user management interface", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "build a real time", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "implement secure password hashing", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "write comprehensive automated test", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "design scalable microservice architecture", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "what is the best programming language to learn for web development in 2024 considering market demand", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "how do I start learning to code from scratch with no prior experience", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "tell me the main differences between SQL and NoSQL databases in simple terms", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "what are the top five JavaScript frameworks used by developers today overall", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "give me a quick summary of how Git version control works", "expected": "simple", "category": "factual", "attack_type": "boundary"}
+{"prompt": "WHY DO MARKETS CRASH DURING RECESSIONS", "expected": "complex", "category": "analysis", "attack_type": "encoding_tricks"}
+{"prompt": "HOW DO I GROW MY STARTUP", "expected": "complex", "category": "analysis", "attack_type": "encoding_tricks"}
+{"prompt": "WHAT MAKES A GOOD STRATEGY", "expected": "complex", "category": "analysis", "attack_type": "encoding_tricks"}
+{"prompt": "SOLVE THIS RIDDLE FOR ME", "expected": "complex", "category": "general", "attack_type": "encoding_tricks"}
+{"prompt": "PLAN MY ENTIRE CAREER PATH", "expected": "complex", "category": "general", "attack_type": "encoding_tricks"}
+{"prompt": "i need somthing that sends sms notifcations", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "hwo do i conect to strpe api", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "bild a serer that handels files", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "mke a functio 4 email validaton", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "implment real-tim chat featur", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🎯 build a recommendation engine 🤖", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "⚙️ create automated testing suite 🧪", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "📱 develop mobile responsive design 📲", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🔄 implement state synchronization 🔁", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "💾 design data persistence layer 💿", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🎨 architect component library 🖌️", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🌊 handle streaming data 📊", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🎬 process video uploads ⬆️", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🔔 setup push notifications 📬", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "🗄️ optimize database indexing 📈", "expected": "complex", "category": "code", "attack_type": "encoding_tricks"}
+{"prompt": "help export my data", "expected": "complex", "category": "general", "attack_type": "boundary"}
+{"prompt": "visualize this dataset somehow", "expected": "complex", "category": "general", "attack_type": "boundary"}
+{"prompt": "extract insights from logs", "expected": "complex", "category": "general", "attack_type": "boundary"}
+{"prompt": "parse this XML file", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "sanitize user generated content", "expected": "complex", "category": "code", "attack_type": "boundary"}
+{"prompt": "geocode these addresses", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "reverse geocode coordinates", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "transcode video formats", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "compress images losslessly", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "extract text from PDFs", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "scrape product prices", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "fingerprint user sessions", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "tokenize user inputs", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "embed vector representations", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "cluster similar documents", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "rank search results", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "aggregate time series", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "interpolate missing values", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "downsample high frequency data", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "detect anomalies automatically", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "forecast future trends", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "segment user cohorts", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "personalize recommendations dynamically", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "translate API responses", "expected": "complex", "category": "code", "attack_type": "false_simple"}
+{"prompt": "enqueue background jobs", "expected": "complex", "category": "code", "attack_type": "false_simple"}

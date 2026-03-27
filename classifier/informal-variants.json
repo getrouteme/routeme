@@ -1,0 +1,587 @@
+{
+  "simple_starters": [
+    {"variant": "whats", "canonical": "what is", "confidence": 0.95},
+    {"variant": "what's", "canonical": "what is", "confidence": 0.98},
+    {"variant": "wat is", "canonical": "what is", "confidence": 0.9},
+    {"variant": "wut is", "canonical": "what is", "confidence": 0.88},
+    {"variant": "wuts", "canonical": "what is", "confidence": 0.88},
+    {"variant": "whatss", "canonical": "what is", "confidence": 0.85},
+    {"variant": "whatis", "canonical": "what is", "confidence": 0.92},
+    {"variant": "wat's", "canonical": "what is", "confidence": 0.9},
+    {"variant": "wht is", "canonical": "what is", "confidence": 0.87},
+    {"variant": "waht is", "canonical": "what is", "confidence": 0.89},
+    {"variant": "WHATS", "canonical": "what is", "confidence": 0.95},
+    {"variant": "WhAt Is", "canonical": "what is", "confidence": 0.93},
+    
+    {"variant": "whos", "canonical": "who is", "confidence": 0.95},
+    {"variant": "who's", "canonical": "who is", "confidence": 0.98},
+    {"variant": "hoo is", "canonical": "who is", "confidence": 0.85},
+    {"variant": "whois", "canonical": "who is", "confidence": 0.92},
+    {"variant": "hu is", "canonical": "who is", "confidence": 0.83},
+    {"variant": "wo is", "canonical": "who is", "confidence": 0.8},
+    {"variant": "WHOS", "canonical": "who is", "confidence": 0.95},
+    
+    {"variant": "wheres", "canonical": "where is", "confidence": 0.95},
+    {"variant": "where's", "canonical": "where is", "confidence": 0.98},
+    {"variant": "wher is", "canonical": "where is", "confidence": 0.88},
+    {"variant": "were is", "canonical": "where is", "confidence": 0.82},
+    {"variant": "whereis", "canonical": "where is", "confidence": 0.92},
+    {"variant": "whre is", "canonical": "where is", "confidence": 0.85},
+    {"variant": "ware is", "canonical": "where is", "confidence": 0.8},
+    
+    {"variant": "hows", "canonical": "how is", "confidence": 0.95},
+    {"variant": "how's", "canonical": "how is", "confidence": 0.98},
+    {"variant": "howis", "canonical": "how is", "confidence": 0.92},
+    {"variant": "hw is", "canonical": "how is", "confidence": 0.83},
+    {"variant": "how do u", "canonical": "how do you", "confidence": 0.95},
+    {"variant": "how do i", "canonical": "how do I", "confidence": 0.98},
+    {"variant": "howdo i", "canonical": "how do I", "confidence": 0.9},
+    {"variant": "how 2", "canonical": "how to", "confidence": 0.93},
+    {"variant": "how can i", "canonical": "how can I", "confidence": 0.98},
+    {"variant": "how can u", "canonical": "how can you", "confidence": 0.92},
+    {"variant": "how do", "canonical": "how do", "confidence": 0.98},
+    {"variant": "howto", "canonical": "how to", "confidence": 0.94},
+    {"variant": "how 2 do", "canonical": "how to do", "confidence": 0.9},
+    
+    {"variant": "whens", "canonical": "when is", "confidence": 0.95},
+    {"variant": "when's", "canonical": "when is", "confidence": 0.98},
+    {"variant": "wen is", "canonical": "when is", "confidence": 0.88},
+    {"variant": "wen was", "canonical": "when was", "confidence": 0.88},
+    {"variant": "whn is", "canonical": "when is", "confidence": 0.85},
+    {"variant": "whenis", "canonical": "when is", "confidence": 0.92},
+    
+    {"variant": "y is", "canonical": "why is", "confidence": 0.9},
+    {"variant": "y does", "canonical": "why does", "confidence": 0.9},
+    {"variant": "why's", "canonical": "why is", "confidence": 0.95},
+    {"variant": "whys", "canonical": "why is", "confidence": 0.93},
+    {"variant": "y do", "canonical": "why do", "confidence": 0.9},
+    {"variant": "y r", "canonical": "why are", "confidence": 0.88},
+    {"variant": "whyis", "canonical": "why is", "confidence": 0.92},
+    {"variant": "wy is", "canonical": "why is", "confidence": 0.85},
+    
+    {"variant": "wat does", "canonical": "what does", "confidence": 0.9},
+    {"variant": "wut does", "canonical": "what does", "confidence": 0.88},
+    {"variant": "what does", "canonical": "what does", "confidence": 0.98},
+    {"variant": "whatdoes", "canonical": "what does", "confidence": 0.92},
+    {"variant": "wht does", "canonical": "what does", "confidence": 0.85},
+    
+    {"variant": "r there", "canonical": "are there", "confidence": 0.9},
+    {"variant": "is there", "canonical": "is there", "confidence": 0.98},
+    {"variant": "are there", "canonical": "are there", "confidence": 0.98},
+    {"variant": "r their", "canonical": "are there", "confidence": 0.75},
+    {"variant": "is der", "canonical": "is there", "confidence": 0.8},
+    {"variant": "r der", "canonical": "are there", "confidence": 0.78},
+    {"variant": "isthere", "canonical": "is there", "confidence": 0.92},
+    
+    {"variant": "can u", "canonical": "can you", "confidence": 0.95},
+    {"variant": "can i", "canonical": "can I", "confidence": 0.98},
+    {"variant": "cld you", "canonical": "could you", "confidence": 0.88},
+    {"variant": "could u", "canonical": "could you", "confidence": 0.93},
+    {"variant": "cud u", "canonical": "could you", "confidence": 0.85},
+    {"variant": "cud you", "canonical": "could you", "confidence": 0.87},
+    {"variant": "can ya", "canonical": "can you", "confidence": 0.9},
+    {"variant": "canu", "canonical": "can you", "confidence": 0.88},
+    {"variant": "cld u", "canonical": "could you", "confidence": 0.88},
+    
+    {"variant": "do u", "canonical": "do you", "confidence": 0.95},
+    {"variant": "does it", "canonical": "does it", "confidence": 0.98},
+    {"variant": "do i", "canonical": "do I", "confidence": 0.98},
+    {"variant": "does this", "canonical": "does this", "confidence": 0.98},
+    {"variant": "doesit", "canonical": "does it", "confidence": 0.9},
+    {"variant": "do ya", "canonical": "do you", "confidence": 0.9},
+    {"variant": "dou", "canonical": "do you", "confidence": 0.83},
+    
+    {"variant": "gimme", "canonical": "give me", "confidence": 0.95},
+    {"variant": "giv me", "canonical": "give me", "confidence": 0.88},
+    {"variant": "give me", "canonical": "give me", "confidence": 0.98},
+    {"variant": "givme", "canonical": "give me", "confidence": 0.85},
+    {"variant": "gime", "canonical": "give me", "confidence": 0.83},
+    {"variant": "gimmi", "canonical": "give me", "confidence": 0.85},
+    
+    {"variant": "tel me", "canonical": "tell me", "confidence": 0.88},
+    {"variant": "tell me", "canonical": "tell me", "confidence": 0.98},
+    {"variant": "tellme", "canonical": "tell me", "confidence": 0.92},
+    {"variant": "tll me", "canonical": "tell me", "confidence": 0.8},
+    
+    {"variant": "pls explain", "canonical": "please explain", "confidence": 0.93},
+    {"variant": "plz explain", "canonical": "please explain", "confidence": 0.93},
+    {"variant": "please explain", "canonical": "please explain", "confidence": 0.98},
+    {"variant": "plsexplain", "canonical": "please explain", "confidence": 0.88},
+    {"variant": "pls tell", "canonical": "please tell", "confidence": 0.93},
+    {"variant": "plz tell", "canonical": "please tell", "confidence": 0.93},
+    
+    {"variant": "show me", "canonical": "show me", "confidence": 0.98},
+    {"variant": "showme", "canonical": "show me", "confidence": 0.92},
+    {"variant": "show mi", "canonical": "show me", "confidence": 0.85},
+    {"variant": "sho me", "canonical": "show me", "confidence": 0.83},
+    
+    {"variant": "explain 2 me", "canonical": "explain to me", "confidence": 0.88},
+    {"variant": "explain to me", "canonical": "explain to me", "confidence": 0.98},
+    {"variant": "explan", "canonical": "explain", "confidence": 0.85},
+    {"variant": "explian", "canonical": "explain", "confidence": 0.85},
+    
+    {"variant": "help me", "canonical": "help me", "confidence": 0.98},
+    {"variant": "helpme", "canonical": "help me", "confidence": 0.92},
+    {"variant": "hlp me", "canonical": "help me", "confidence": 0.83},
+    {"variant": "help mi", "canonical": "help me", "confidence": 0.85},
+    
+    {"variant": "lemme know", "canonical": "let me know", "confidence": 0.93},
+    {"variant": "let me know", "canonical": "let me know", "confidence": 0.98},
+    {"variant": "lmk", "canonical": "let me know", "confidence": 0.95},
+    
+    {"variant": "i need", "canonical": "I need", "confidence": 0.98},
+    {"variant": "ineed", "canonical": "I need", "confidence": 0.9},
+    {"variant": "i ned", "canonical": "I need", "confidence": 0.83},
+    {"variant": "i want", "canonical": "I want", "confidence": 0.98},
+    {"variant": "iwant", "canonical": "I want", "confidence": 0.9},
+    {"variant": "i wnt", "canonical": "I want", "confidence": 0.83},
+    {"variant": "i wanna", "canonical": "I want to", "confidence": 0.95},
+    
+    {"variant": "cud u help", "canonical": "could you help", "confidence": 0.88},
+    {"variant": "can u help", "canonical": "can you help", "confidence": 0.95},
+    {"variant": "plz help", "canonical": "please help", "confidence": 0.93},
+    {"variant": "pls help", "canonical": "please help", "confidence": 0.93},
+    
+    {"variant": "wat r", "canonical": "what are", "confidence": 0.9},
+    {"variant": "what r", "canonical": "what are", "confidence": 0.92},
+    {"variant": "whut is", "canonical": "what is", "confidence": 0.85},
+    {"variant": "wut r", "canonical": "what are", "confidence": 0.88},
+    
+    {"variant": "how come", "canonical": "how come", "confidence": 0.98},
+    {"variant": "y not", "canonical": "why not", "confidence": 0.9},
+    {"variant": "why not", "canonical": "why not", "confidence": 0.98},
+    {"variant": "wynot", "canonical": "why not", "confidence": 0.85},
+    
+    {"variant": "im trying 2", "canonical": "I'm trying to", "confidence": 0.9},
+    {"variant": "im tryna", "canonical": "I'm trying to", "confidence": 0.92},
+    {"variant": "im trying to", "canonical": "I'm trying to", "confidence": 0.98},
+    {"variant": "tryna", "canonical": "trying to", "confidence": 0.93},
+    
+    {"variant": "need 2", "canonical": "need to", "confidence": 0.9},
+    {"variant": "need to", "canonical": "need to", "confidence": 0.98},
+    {"variant": "want 2", "canonical": "want to", "confidence": 0.9},
+    {"variant": "wanna", "canonical": "want to", "confidence": 0.95},
+    {"variant": "gonna", "canonical": "going to", "confidence": 0.95},
+    
+    {"variant": "shud i", "canonical": "should I", "confidence": 0.9},
+    {"variant": "should i", "canonical": "should I", "confidence": 0.98},
+    {"variant": "shuld i", "canonical": "should I", "confidence": 0.85},
+    {"variant": "shld i", "canonical": "should I", "confidence": 0.83},
+    
+    {"variant": "wud u", "canonical": "would you", "confidence": 0.88},
+    {"variant": "would u", "canonical": "would you", "confidence": 0.93},
+    {"variant": "wuld u", "canonical": "would you", "confidence": 0.83},
+    
+    {"variant": "did u", "canonical": "did you", "confidence": 0.95},
+    {"variant": "did ya", "canonical": "did you", "confidence": 0.9},
+    {"variant": "didya", "canonical": "did you", "confidence": 0.88},
+    
+    {"variant": "hav u", "canonical": "have you", "confidence": 0.88},
+    {"variant": "have u", "canonical": "have you", "confidence": 0.93},
+    {"variant": "u have", "canonical": "you have", "confidence": 0.92},
+    {"variant": "u got", "canonical": "you got", "confidence": 0.93}
+  ],
+  
+  "code_keywords": [
+    {"variant": "fix my code", "canonical": "debug", "confidence": 0.9},
+    {"variant": "fix my cod", "canonical": "debug", "confidence": 0.85},
+    {"variant": "fix dis code", "canonical": "debug", "confidence": 0.83},
+    {"variant": "my code broke", "canonical": "bug", "confidence": 0.88},
+    {"variant": "code broken", "canonical": "bug", "confidence": 0.87},
+    {"variant": "code broke", "canonical": "bug", "confidence": 0.88},
+    {"variant": "code dont work", "canonical": "bug", "confidence": 0.85},
+    {"variant": "code doesn't work", "canonical": "bug", "confidence": 0.9},
+    {"variant": "code doesnt work", "canonical": "bug", "confidence": 0.9},
+    {"variant": "it wont compile", "canonical": "compilation error", "confidence": 0.88},
+    {"variant": "wont compile", "canonical": "compilation error", "confidence": 0.9},
+    {"variant": "doesnt compile", "canonical": "compilation error", "confidence": 0.9},
+    {"variant": "wont run", "canonical": "runtime error", "confidence": 0.88},
+    {"variant": "doesnt work", "canonical": "bug", "confidence": 0.88},
+    {"variant": "not working", "canonical": "bug", "confidence": 0.9},
+    {"variant": "isnt working", "canonical": "bug", "confidence": 0.88},
+    
+    {"variant": "debug", "canonical": "debug", "confidence": 0.98},
+    {"variant": "debugg", "canonical": "debug", "confidence": 0.9},
+    {"variant": "de-bug", "canonical": "debug", "confidence": 0.88},
+    {"variant": "dbug", "canonical": "debug", "confidence": 0.85},
+    {"variant": "debg", "canonical": "debug", "confidence": 0.8},
+    
+    {"variant": "build me a", "canonical": "create", "confidence": 0.9},
+    {"variant": "build me", "canonical": "create", "confidence": 0.88},
+    {"variant": "make me a", "canonical": "create", "confidence": 0.92},
+    {"variant": "make me an", "canonical": "create", "confidence": 0.92},
+    {"variant": "gimme a", "canonical": "create", "confidence": 0.88},
+    {"variant": "create me a", "canonical": "create", "confidence": 0.9},
+    {"variant": "write me a", "canonical": "create", "confidence": 0.9},
+    
+    {"variant": "api", "canonical": "API", "confidence": 0.98},
+    {"variant": "API", "canonical": "API", "confidence": 0.98},
+    {"variant": "Api", "canonical": "API", "confidence": 0.98},
+    {"variant": "rest api", "canonical": "REST API", "confidence": 0.98},
+    {"variant": "restapi", "canonical": "REST API", "confidence": 0.92},
+    
+    {"variant": "databse", "canonical": "database", "confidence": 0.9},
+    {"variant": "database", "canonical": "database", "confidence": 0.98},
+    {"variant": "data base", "canonical": "database", "confidence": 0.88},
+    {"variant": "db", "canonical": "database", "confidence": 0.95},
+    {"variant": "datbase", "canonical": "database", "confidence": 0.88},
+    
+    {"variant": "funtion", "canonical": "function", "confidence": 0.9},
+    {"variant": "function", "canonical": "function", "confidence": 0.98},
+    {"variant": "functon", "canonical": "function", "confidence": 0.88},
+    {"variant": "funciton", "canonical": "function", "confidence": 0.88},
+    {"variant": "fucntion", "canonical": "function", "confidence": 0.85},
+    {"variant": "func", "canonical": "function", "confidence": 0.93},
+    
+    {"variant": "algorythm", "canonical": "algorithm", "confidence": 0.88},
+    {"variant": "algorithm", "canonical": "algorithm", "confidence": 0.98},
+    {"variant": "algorithim", "canonical": "algorithm", "confidence": 0.85},
+    {"variant": "algo", "canonical": "algorithm", "confidence": 0.93},
+    {"variant": "algoritm", "canonical": "algorithm", "confidence": 0.85},
+    
+    {"variant": "authentcation", "canonical": "authentication", "confidence": 0.88},
+    {"variant": "authentication", "canonical": "authentication", "confidence": 0.98},
+    {"variant": "authetication", "canonical": "authentication", "confidence": 0.83},
+    {"variant": "auth", "canonical": "authentication", "confidence": 0.95},
+    {"variant": "authentification", "canonical": "authentication", "confidence": 0.8},
+    
+    {"variant": "middlewear", "canonical": "middleware", "confidence": 0.88},
+    {"variant": "middleware", "canonical": "middleware", "confidence": 0.98},
+    {"variant": "midleware", "canonical": "middleware", "confidence": 0.85},
+    {"variant": "middle ware", "canonical": "middleware", "confidence": 0.83},
+    
+    {"variant": "variabel", "canonical": "variable", "confidence": 0.88},
+    {"variant": "variable", "canonical": "variable", "confidence": 0.98},
+    {"variant": "varible", "canonical": "variable", "confidence": 0.85},
+    {"variant": "var", "canonical": "variable", "confidence": 0.95},
+    
+    {"variant": "arry", "canonical": "array", "confidence": 0.85},
+    {"variant": "array", "canonical": "array", "confidence": 0.98},
+    {"variant": "aray", "canonical": "array", "confidence": 0.83},
+    {"variant": "arr", "canonical": "array", "confidence": 0.93},
+    
+    {"variant": "objet", "canonical": "object", "confidence": 0.85},
+    {"variant": "object", "canonical": "object", "confidence": 0.98},
+    {"variant": "objct", "canonical": "object", "confidence": 0.83},
+    {"variant": "obj", "canonical": "object", "confidence": 0.95},
+    
+    {"variant": "paramter", "canonical": "parameter", "confidence": 0.88},
+    {"variant": "parameter", "canonical": "parameter", "confidence": 0.98},
+    {"variant": "param", "canonical": "parameter", "confidence": 0.95},
+    {"variant": "paramerter", "canonical": "parameter", "confidence": 0.83},
+    
+    {"variant": "string", "canonical": "string", "confidence": 0.98},
+    {"variant": "strng", "canonical": "string", "confidence": 0.83},
+    {"variant": "str", "canonical": "string", "confidence": 0.95},
+    
+    {"variant": "intger", "canonical": "integer", "confidence": 0.88},
+    {"variant": "integer", "canonical": "integer", "confidence": 0.98},
+    {"variant": "int", "canonical": "integer", "confidence": 0.95},
+    {"variant": "integr", "canonical": "integer", "confidence": 0.8},
+    
+    {"variant": "boolean", "canonical": "boolean", "confidence": 0.98},
+    {"variant": "bool", "canonical": "boolean", "confidence": 0.95},
+    {"variant": "boolen", "canonical": "boolean", "confidence": 0.85},
+    
+    {"variant": "clss", "canonical": "class", "confidence": 0.85},
+    {"variant": "class", "canonical": "class", "confidence": 0.98},
+    {"variant": "clas", "canonical": "class", "confidence": 0.83},
+    
+    {"variant": "method", "canonical": "method", "confidence": 0.98},
+    {"variant": "metod", "canonical": "method", "confidence": 0.85},
+    {"variant": "methd", "canonical": "method", "confidence": 0.8},
+    
+    {"variant": "exeption", "canonical": "exception", "confidence": 0.88},
+    {"variant": "exception", "canonical": "exception", "confidence": 0.98},
+    {"variant": "excpetion", "canonical": "exception", "confidence": 0.83},
+    {"variant": "exceptoin", "canonical": "exception", "confidence": 0.83},
+    
+    {"variant": "error", "canonical": "error", "confidence": 0.98},
+    {"variant": "eror", "canonical": "error", "confidence": 0.88},
+    {"variant": "err", "canonical": "error", "confidence": 0.95},
+    {"variant": "erro", "canonical": "error", "confidence": 0.85},
+    
+    {"variant": "complie", "canonical": "compile", "confidence": 0.85},
+    {"variant": "compile", "canonical": "compile", "confidence": 0.98},
+    {"variant": "complile", "canonical": "compile", "confidence": 0.8},
+    
+    {"variant": "syntax", "canonical": "syntax", "confidence": 0.98},
+    {"variant": "syntx", "canonical": "syntax", "confidence": 0.85},
+    {"variant": "synax", "canonical": "syntax", "confidence": 0.83},
+    
+    {"variant": "optimize", "canonical": "optimize", "confidence": 0.98},
+    {"variant": "optimise", "canonical": "optimize", "confidence": 0.95},
+    {"variant": "optimze", "canonical": "optimize", "confidence": 0.85},
+    
+    {"variant": "refactor", "canonical": "refactor", "confidence": 0.98},
+    {"variant": "refactr", "canonical": "refactor", "confidence": 0.83},
+    {"variant": "re-factor", "canonical": "refactor", "confidence": 0.9},
+    
+    {"variant": "deploy", "canonical": "deploy", "confidence": 0.98},
+    {"variant": "deploi", "canonical": "deploy", "confidence": 0.83},
+    {"variant": "deply", "canonical": "deploy", "confidence": 0.8},
+    
+    {"variant": "test", "canonical": "test", "confidence": 0.98},
+    {"variant": "tst", "canonical": "test", "confidence": 0.85},
+    {"variant": "testing", "canonical": "test", "confidence": 0.95},
+    
+    {"variant": "query", "canonical": "query", "confidence": 0.98},
+    {"variant": "qry", "canonical": "query", "confidence": 0.88},
+    {"variant": "querry", "canonical": "query", "confidence": 0.85},
+    
+    {"variant": "script", "canonical": "script", "confidence": 0.98},
+    {"variant": "scrpt", "canonical": "script", "confidence": 0.83},
+    {"variant": "scritp", "canonical": "script", "confidence": 0.83},
+    
+    {"variant": "programm", "canonical": "program", "confidence": 0.88},
+    {"variant": "program", "canonical": "program", "confidence": 0.98},
+    {"variant": "progam", "canonical": "program", "confidence": 0.83},
+    
+    {"variant": "libary", "canonical": "library", "confidence": 0.88},
+    {"variant": "library", "canonical": "library", "confidence": 0.98},
+    {"variant": "librry", "canonical": "library", "confidence": 0.8},
+    {"variant": "lib", "canonical": "library", "confidence": 0.95},
+    
+    {"variant": "framework", "canonical": "framework", "confidence": 0.98},
+    {"variant": "framwork", "canonical": "framework", "confidence": 0.85},
+    {"variant": "fram work", "canonical": "framework", "confidence": 0.8}
+  ],
+  
+  "complex_keywords": [
+    {"variant": "in detail", "canonical": "in detail", "confidence": 0.98},
+    {"variant": "in detial", "canonical": "in detail", "confidence": 0.9},
+    {"variant": "detailed", "canonical": "in detail", "confidence": 0.93},
+    {"variant": "in depth", "canonical": "in detail", "confidence": 0.95},
+    {"variant": "indepth", "canonical": "in detail", "confidence": 0.92},
+    {"variant": "in-depth", "canonical": "in detail", "confidence": 0.95},
+    {"variant": "in detal", "canonical": "in detail", "confidence": 0.88},
+    
+    {"variant": "step by step", "canonical": "step by step", "confidence": 0.98},
+    {"variant": "step-by-step", "canonical": "step by step", "confidence": 0.98},
+    {"variant": "stepbystep", "canonical": "step by step", "confidence": 0.92},
+    {"variant": "step bi step", "canonical": "step by step", "confidence": 0.85},
+    {"variant": "step by step", "canonical": "step by step", "confidence": 0.88},
+    {"variant": "steb by step", "canonical": "step by step", "confidence": 0.83},
+    
+    {"variant": "analyze", "canonical": "analyze", "confidence": 0.98},
+    {"variant": "analyse", "canonical": "analyze", "confidence": 0.95},
+    {"variant": "analize", "canonical": "analyze", "confidence": 0.88},
+    {"variant": "analise", "canonical": "analyze", "confidence": 0.85},
+    {"variant": "anlyze", "canonical": "analyze", "confidence": 0.83},
+    
+    {"variant": "compare", "canonical": "compare", "confidence": 0.98},
+    {"variant": "compair", "canonical": "compare", "confidence": 0.88},
+    {"variant": "compar", "canonical": "compare", "confidence": 0.85},
+    {"variant": "compre", "canonical": "compare", "confidence": 0.8},
+    
+    {"variant": "comprehensive", "canonical": "comprehensive", "confidence": 0.98},
+    {"variant": "comprhensive", "canonical": "comprehensive", "confidence": 0.88},
+    {"variant": "comprehnsive", "canonical": "comprehensive", "confidence": 0.85},
+    {"variant": "comprehenive", "canonical": "comprehensive", "confidence": 0.83},
+    {"variant": "comprensive", "canonical": "comprehensive", "confidence": 0.85},
+    
+    {"variant": "thorough", "canonical": "thorough", "confidence": 0.98},
+    {"variant": "thorogh", "canonical": "thorough", "confidence": 0.85},
+    {"variant": "thourgh", "canonical": "thorough", "confidence": 0.83},
+    {"variant": "thorouh", "canonical": "thorough", "confidence": 0.83},
+    
+    {"variant": "complete", "canonical": "complete", "confidence": 0.98},
+    {"variant": "complet", "canonical": "complete", "confidence": 0.88},
+    {"variant": "completly", "canonical": "completely", "confidence": 0.85},
+    {"variant": "completely", "canonical": "completely", "confidence": 0.98},
+    
+    {"variant": "complicated", "canonical": "complicated", "confidence": 0.98},
+    {"variant": "complicted", "canonical": "complicated", "confidence": 0.85},
+    {"variant": "complicaed", "canonical": "complicated", "confidence": 0.83},
+    
+    {"variant": "complex", "canonical": "complex", "confidence": 0.98},
+    {"variant": "complx", "canonical": "complex", "confidence": 0.85},
+    {"variant": "comlpex", "canonical": "complex", "confidence": 0.83},
+    
+    {"variant": "detailed breakdown", "canonical": "detailed breakdown", "confidence": 0.98},
+    {"variant": "detaild breakdown", "canonical": "detailed breakdown", "confidence": 0.88},
+    
+    {"variant": "summarize", "canonical": "summarize", "confidence": 0.98},
+    {"variant": "summarise", "canonical": "summarize", "confidence": 0.95},
+    {"variant": "summerize", "canonical": "summarize", "confidence": 0.85},
+    {"variant": "summrize", "canonical": "summarize", "confidence": 0.83},
+    
+    {"variant": "overview", "canonical": "overview", "confidence": 0.98},
+    {"variant": "over view", "canonical": "overview", "confidence": 0.9},
+    {"variant": "overvew", "canonical": "overview", "confidence": 0.85},
+    
+    {"variant": "walkthrough", "canonical": "walkthrough", "confidence": 0.98},
+    {"variant": "walk through", "canonical": "walkthrough", "confidence": 0.95},
+    {"variant": "walk-through", "canonical": "walkthrough", "confidence": 0.95},
+    
+    {"variant": "tutorial", "canonical": "tutorial", "confidence": 0.98},
+    {"variant": "tutrial", "canonical": "tutorial", "confidence": 0.85},
+    {"variant": "tut", "canonical": "tutorial", "confidence": 0.88}
+  ],
+  
+  "greetings": [
+    {"variant": "hey", "canonical": "hey", "confidence": 0.98},
+    {"variant": "heyy", "canonical": "hey", "confidence": 0.95},
+    {"variant": "heyyy", "canonical": "hey", "confidence": 0.93},
+    {"variant": "heyyyy", "canonical": "hey", "confidence": 0.9},
+    {"variant": "hei", "canonical": "hey", "confidence": 0.88},
+    {"variant": "hai", "canonical": "hey", "confidence": 0.88},
+    {"variant": "HEY", "canonical": "hey", "confidence": 0.98},
+    
+    {"variant": "hi", "canonical": "hi", "confidence": 0.98},
+    {"variant": "hii", "canonical": "hi", "confidence": 0.95},
+    {"variant": "hiii", "canonical": "hi", "confidence": 0.93},
+    {"variant": "hiiii", "canonical": "hi", "confidence": 0.9},
+    {"variant": "HI", "canonical": "hi", "confidence": 0.98},
+    
+    {"variant": "hello", "canonical": "hello", "confidence": 0.98},
+    {"variant": "helo", "canonical": "hello", "confidence": 0.85},
+    {"variant": "hllo", "canonical": "hello", "confidence": 0.83},
+    {"variant": "helloo", "canonical": "hello", "confidence": 0.93},
+    
+    {"variant": "thanks", "canonical": "thanks", "confidence": 0.98},
+    {"variant": "thx", "canonical": "thanks", "confidence": 0.95},
+    {"variant": "thnx", "canonical": "thanks", "confidence": 0.93},
+    {"variant": "ty", "canonical": "thanks", "confidence": 0.95},
+    {"variant": "tysm", "canonical": "thank you so much", "confidence": 0.95},
+    {"variant": "thks", "canonical": "thanks", "confidence": 0.9},
+    {"variant": "thanx", "canonical": "thanks", "confidence": 0.93},
+    {"variant": "thank you", "canonical": "thank you", "confidence": 0.98},
+    {"variant": "thank u", "canonical": "thank you", "confidence": 0.95},
+    {"variant": "thnk u", "canonical": "thank you", "confidence": 0.88},
+    {"variant": "tnx", "canonical": "thanks", "confidence": 0.9},
+    {"variant": "tyvm", "canonical": "thank you very much", "confidence": 0.93},
+    
+    {"variant": "yes", "canonical": "yes", "confidence": 0.98},
+    {"variant": "yea", "canonical": "yes", "confidence": 0.95},
+    {"variant": "yah", "canonical": "yes", "confidence": 0.93},
+    {"variant": "ya", "canonical": "yes", "confidence": 0.93},
+    {"variant": "yup", "canonical": "yes", "confidence": 0.95},
+    {"variant": "yepp", "canonical": "yes", "confidence": 0.93},
+    {"variant": "ye", "canonical": "yes", "confidence": 0.9},
+    {"variant": "yeh", "canonical": "yes", "confidence": 0.93},
+    {"variant": "yas", "canonical": "yes", "confidence": 0.93},
+    {"variant": "yeah", "canonical": "yes", "confidence": 0.98},
+    {"variant": "yess", "canonical": "yes", "confidence": 0.95},
+    {"variant": "yesss", "canonical": "yes", "confidence": 0.93},
+    
+    {"variant": "no", "canonical": "no", "confidence": 0.98},
+    {"variant": "noo", "canonical": "no", "confidence": 0.93},
+    {"variant": "nooo", "canonical": "no", "confidence": 0.9},
+    {"variant": "naw", "canonical": "no", "confidence": 0.9},
+    {"variant": "na", "canonical": "no", "confidence": 0.88},
+    {"variant": "nop", "canonical": "no", "confidence": 0.9},
+    {"variant": "nope", "canonical": "no", "confidence": 0.95},
+    {"variant": "nah", "canonical": "no", "confidence": 0.93},
+    
+    {"variant": "okay", "canonical": "okay", "confidence": 0.98},
+    {"variant": "okey", "canonical": "okay", "confidence": 0.93},
+    {"variant": "okie", "canonical": "okay", "confidence": 0.9},
+    {"variant": "k", "canonical": "okay", "confidence": 0.9},
+    {"variant": "kk", "canonical": "okay", "confidence": 0.93},
+    {"variant": "okk", "canonical": "okay", "confidence": 0.93},
+    {"variant": "oki", "canonical": "okay", "confidence": 0.9},
+    {"variant": "ok", "canonical": "okay", "confidence": 0.95},
+    {"variant": "OK", "canonical": "okay", "confidence": 0.95},
+    {"variant": "kkk", "canonical": "okay", "confidence": 0.88},
+    {"variant": "kay", "canonical": "okay", "confidence": 0.9},
+    
+    {"variant": "sup", "canonical": "what's up", "confidence": 0.95},
+    {"variant": "wassup", "canonical": "what's up", "confidence": 0.93},
+    {"variant": "whatsup", "canonical": "what's up", "confidence": 0.93},
+    {"variant": "wussup", "canonical": "what's up", "confidence": 0.9},
+    
+    {"variant": "bye", "canonical": "bye", "confidence": 0.98},
+    {"variant": "byee", "canonical": "bye", "confidence": 0.95},
+    {"variant": "byeee", "canonical": "bye", "confidence": 0.93},
+    {"variant": "cya", "canonical": "see you", "confidence": 0.93},
+    {"variant": "see ya", "canonical": "see you", "confidence": 0.95}
+  ],
+  
+  "slang": [
+    {"variant": "eli5", "meaning": "explain like I'm 5", "complexity": "simple", "confidence": 0.95},
+    {"variant": "ELI5", "meaning": "explain like I'm 5", "complexity": "simple", "confidence": 0.95},
+    
+    {"variant": "tldr", "meaning": "too long didn't read", "complexity": "simple", "confidence": 0.95},
+    {"variant": "tl;dr", "meaning": "too long didn't read", "complexity": "simple", "confidence": 0.95},
+    {"variant": "TLDR", "meaning": "too long didn't read", "complexity": "simple", "confidence": 0.95},
+    {"variant": "TL;DR", "meaning": "too long didn't read", "complexity": "simple", "confidence": 0.95},
+    {"variant": "tl dr", "meaning": "too long didn't read", "complexity": "simple", "confidence": 0.93},
+    
+    {"variant": "imo", "meaning": "in my opinion", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "IMO", "meaning": "in my opinion", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "imho", "meaning": "in my humble opinion", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "IMHO", "meaning": "in my humble opinion", "complexity": "neutral", "confidence": 0.95},
+    
+    {"variant": "tbh", "meaning": "to be honest", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "TBH", "meaning": "to be honest", "complexity": "neutral", "confidence": 0.95},
+    
+    {"variant": "idk", "meaning": "I don't know", "complexity": "simple", "confidence": 0.95},
+    {"variant": "IDK", "meaning": "I don't know", "complexity": "simple", "confidence": 0.95},
+    {"variant": "dunno", "meaning": "don't know", "complexity": "simple", "confidence": 0.93},
+    
+    {"variant": "wdym", "meaning": "what do you mean", "complexity": "neutral", "confidence": 0.93},
+    {"variant": "WDYM", "meaning": "what do you mean", "complexity": "neutral", "confidence": 0.93},
+    
+    {"variant": "lmk", "meaning": "let me know", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "LMK", "meaning": "let me know", "complexity": "neutral", "confidence": 0.95},
+    
+    {"variant": "brb", "meaning": "be right back", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "BRB", "meaning": "be right back", "complexity": "neutral", "confidence": 0.95},
+    
+    {"variant": "gtg", "meaning": "got to go", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "GTG", "meaning": "got to go", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "g2g", "meaning": "got to go", "complexity": "neutral", "confidence": 0.93},
+    
+    {"variant": "ttyl", "meaning": "talk to you later", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "TTYL", "meaning": "talk to you later", "complexity": "neutral", "confidence": 0.95},
+    
+    {"variant": "afaik", "meaning": "as far as I know", "complexity": "neutral", "confidence": 0.93},
+    {"variant": "AFAIK", "meaning": "as far as I know", "complexity": "neutral", "confidence": 0.93},
+    
+    {"variant": "iirc", "meaning": "if I recall correctly", "complexity": "neutral", "confidence": 0.93},
+    {"variant": "IIRC", "meaning": "if I recall correctly", "complexity": "neutral", "confidence": 0.93},
+    
+    {"variant": "fyi", "meaning": "for your information", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "FYI", "meaning": "for your information", "complexity": "neutral", "confidence": 0.95},
+    
+    {"variant": "btw", "meaning": "by the way", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "BTW", "meaning": "by the way", "complexity": "neutral", "confidence": 0.95},
+    
+    {"variant": "asap", "meaning": "as soon as possible", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "ASAP", "meaning": "as soon as possible", "complexity": "neutral", "confidence": 0.95},
+    
+    {"variant": "omg", "meaning": "oh my god", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "OMG", "meaning": "oh my god", "complexity": "neutral", "confidence": 0.95},
+    
+    {"variant": "lol", "meaning": "laughing out loud", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "LOL", "meaning": "laughing out loud", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "lmao", "meaning": "laughing my ass off", "complexity": "neutral", "confidence": 0.95},
+    
+    {"variant": "nvm", "meaning": "never mind", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "NVM", "meaning": "never mind", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "nvmd", "meaning": "never mind", "complexity": "neutral", "confidence": 0.9},
+    
+    {"variant": "bc", "meaning": "because", "complexity": "neutral", "confidence": 0.93},
+    {"variant": "cuz", "meaning": "because", "confidence": 0.93},
+    {"variant": "cos", "meaning": "because", "complexity": "neutral", "confidence": 0.9},
+    {"variant": "bcuz", "meaning": "because", "complexity": "neutral", "confidence": 0.88},
+    {"variant": "coz", "meaning": "because", "complexity": "neutral", "confidence": 0.88},
+    
+    {"variant": "w/", "meaning": "with", "complexity": "neutral", "confidence": 0.9},
+    {"variant": "w/o", "meaning": "without", "complexity": "neutral", "confidence": 0.9},
+    
+    {"variant": "u", "meaning": "you", "complexity": "neutral", "confidence": 0.93},
+    {"variant": "ur", "meaning": "your", "complexity": "neutral", "confidence": 0.93},
+    {"variant": "r", "meaning": "are", "complexity": "neutral", "confidence": 0.9},
+    
+    {"variant": "b4", "meaning": "before", "complexity": "neutral", "confidence": 0.9},
+    {"variant": "2", "meaning": "to/too", "complexity": "neutral", "confidence": 0.88},
+    {"variant": "4", "meaning": "for", "complexity": "neutral", "confidence": 0.88},
+    
+    {"variant": "pls", "meaning": "please", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "plz", "meaning": "please", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "PLS", "meaning": "please", "complexity": "neutral", "confidence": 0.95},
+    {"variant": "PLZ", "meaning": "please", "complexity": "neutral", "confidence": 0.95}
+  ]
+}

@@ -1,0 +1,14 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="16" fill="#1A1F35"/>
+  <!-- Key bow (circle ring) -->
+  <circle cx="38" cy="64" r="18" stroke="white" stroke-width="5" fill="none"/>
+  <!-- Key shaft - two parallel bars -->
+  <rect x="56" y="55" width="52" height="7" rx="1" fill="white"/>
+  <rect x="56" y="66" width="52" height="7" rx="1" fill="white"/>
+  <!-- Top prong -->
+  <polygon points="82,55 96,39 100,39 100,43 86,55" fill="white"/>
+  <rect x="96" y="39" width="12" height="6" rx="1" fill="white"/>
+  <!-- Bottom prong -->
+  <polygon points="82,73 86,73 100,85 100,89 96,89" fill="white"/>
+  <rect x="96" y="83" width="12" height="6" rx="1" fill="white"/>
+</svg>

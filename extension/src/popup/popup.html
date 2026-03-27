@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+  <title>RouteMe</title>
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header>
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">RouteMe</span>
+      </div>
+      <div class="header-controls">
+        <span class="stat-saved" id="savedToday">0 saved today</span>
+        <button class="pause-btn" id="pauseBtn" title="Pause/resume RouteMe">▶</button>
+      </div>
+    </header>
+
+    <!-- Tab Navigation -->
+    <nav class="tabs">
+      <button class="tab active" data-tab="dashboard">Dashboard</button>
+      <button class="tab" data-tab="stack">My Stack</button>
+      <button class="tab" data-tab="settings">Settings</button>
+    </nav>
+
+    <!-- Dashboard Tab -->
+    <section id="tab-dashboard" class="tab-content active">
+      <div class="stats-grid">
+        <div class="stat-card accent savings-hero">
+          <div class="stat-number" id="statSavedDollars">$0.00</div>
+          <div class="stat-label">Estimated savings (all time)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="statSavedToday">$0.00</div>
+          <div class="stat-label">Saved today</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="statRoutedCount">0</div>
+          <div class="stat-label">Messages routed</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Recent Activity</h3>
+        <div id="recentActivity" class="activity-list">
+          <div class="empty-state">No activity yet. Start chatting with AI!</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Model Usage</h3>
+        <div id="modelUsage" class="usage-bars">
+          <div class="empty-state">No data yet</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack Tab -->
+    <section id="tab-stack" class="tab-content">
+      <!-- Explanation -->
+      <div class="section">
+        <div class="stack-explainer">
+          <p>Add API keys for <strong>context migration</strong> — when you hit a rate limit, RouteMe can compact your conversation and continue on a free model.</p>
+          <p class="stack-note">RouteMe works without keys (routing suggestions are always free). Keys unlock seamless conversation handoff.</p>
+        </div>
+      </div>
+
+      <!-- Free Models -->
+      <div class="section">
+        <div class="group-header free-header">
+          <h3>🆓 Free Models <span class="group-tag recommended">Recommended</span></h3>
+          <span class="group-subtitle">For context migration — add at least one</span>
+        </div>
+        <div id="freeModelList" class="model-list">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- OpenRouter -->
+      <div class="section">
+        <div class="group-header openrouter-header">
+          <h3>🔗 OpenRouter</h3>
+          <span class="group-subtitle">One key for 200+ models — also works for migration</span>
+        </div>
+        <div id="openrouterModelList" class="model-list">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Recommendations -->
+      <div id="recommendations" class="recommendations" style="display:none;">
+        <h3>💡 Recommendations</h3>
+        <div id="recList"></div>
+      </div>
+    </section>
+
+    <!-- Settings Tab -->
+    <section id="tab-settings" class="tab-content">
+      <div class="section">
+        <h3>Routing Rules</h3>
+        <p class="section-desc">Override automatic routing for specific task types.</p>
+        
+        <div id="routingRules" class="rules-list">
+          <div class="rule-row">
+            <label>Code tasks →</label>
+            <select id="rule-code" class="rule-select">
+              <option value="auto">Auto (best available)</option>
+            </select>
+          </div>
+          <div class="rule-row">
+            <label>Writing tasks →</label>
+            <select id="rule-writing" class="rule-select">
+              <option value="auto">Auto (best available)</option>
+            </select>
+          </div>
+          <div class="rule-row">
+            <label>Simple lookups →</label>
+            <select id="rule-factual" class="rule-select">
+              <option value="auto">Auto (cheapest capable)</option>
+            </select>
+          </div>
+          <div class="rule-row">
+            <label>Analysis →</label>
+            <select id="rule-analysis" class="rule-select">
+              <option value="auto">Auto (best available)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Preferences</h3>
+        <label class="toggle-row">
+          <input type="checkbox" id="prefShowBadge" checked>
+          <span>Show routing badge on AI sites</span>
+        </label>
+        <label class="toggle-row">
+          <input type="checkbox" id="prefAutoRoute" checked>
+          <span>Auto-route (uncheck to confirm each time)</span>
+        </label>
+        <label class="toggle-row">
+          <input type="checkbox" id="prefUnsureFree">
+          <span>When unsure, default to free model (saves tokens)</span>
+        </label>
+      </div>
+
+      <div class="section">
+        <button class="btn-danger" id="btnClearData">Clear All Data</button>
+        <p class="section-desc">Removes all keys and usage data from this device.</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+*.crx
+*.pem
+*.zip
+.DS_Store
+.byok/

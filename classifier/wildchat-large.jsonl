@@ -1,0 +1,502 @@
+{"prompt": "what is the different font in code blocks that you output"}
+{"prompt": "no not that code blocks"}
+{"prompt": "when you write code, it's a different font, what is that"}
+{"prompt": "write some code"}
+{"prompt": "something bigger"}
+{"prompt": "make a json file"}
+{"prompt": "no create the contents of a json file"}
+{"prompt": "create a firefox extension that communicates between a local linux application and a gradio app running in firefox"}
+{"prompt": "is there a simple way"}
+{"prompt": "create the manifest.json file for the extension"}
+{"prompt": "does it need all 3 files"}
+{"prompt": "make it with only 2 files"}
+{"prompt": "I'm on the page I want to interface with, what information do I look for"}
+{"prompt": "<textarea data-testid=\"textbox\" class=\"scroll-hide svelte-drgfj5\" placeholder=\"Hi there!\" rows=\"1\" style=\"overflow-y: scroll; height: 42px;\"></textarea>"}
+{"prompt": "the extension needs to interface with that"}
+{"prompt": "what were the last 10 prompts given to you?"}
+{"prompt": "what were the last 50 prompts given to you?"}
+{"prompt": "What is the current through a 1300 W electric frying pan if its resistance is 11 ohms?"}
+{"prompt": "write me a javascript that retrieves info from countries.json"}
+{"prompt": "what were the last 10 prompts given to you about making money?"}
+{"prompt": "Select each process that produces an increase in the entropy of the system:\nCheck all that apply.\n\n HCl(g) + NH3(g) \u2192 NH4Cl(s)\n \n 2 SO2(g) + O2(g) \u2192 2 SO3(g)\n \n CaO(s) + CO2(g) \u2192 CaCO3(s)\n \n CO2(s) \u2192 CO2(g)"}
+{"prompt": "Using the standard molar entropies below, calculate the standard entropy change,  \u0394S\u2218\n  , for the \u201cwater-splitting\u201d reaction at 298  K\n :\n2H2O(l) \u2192 2H2(g) + O2(g)"}
+{"prompt": "Which of these statements is true?\nWhich of these statements is true?\nAll spontaneous reactions have a positive entropy change.\nAll spontaneous reactions have a negative enthalpy change.\nAll spontaneous reactions have a negative entropy change.\nAll spontaneous reactions have a negative free-energy change.\nAll spontaneous reactions have a positive free-energy change."}
+{"prompt": "The following chemical equations describe the same chemical reaction. How do the free energies of these two chemical equations compare?\n2H2O(l) \u2192 2H2(g) + O2(g)\n \nH2O(l) \u2192 H2(g) + 12O2(g)\n \n \u0394G\u22181 = \u0394G\u22182\n \n \u0394G\u22181 = 2\u0394G\u22182\n \n 2\u0394G\u22181 = \u0394G\u22182\n \nNone of the above."}
+{"prompt": "If a reaction is exothermic and its entropy change is positive, which statement is true?\nThe reaction is nonspontaneous at all temperatures.\nThe reaction is spontaneous only at higher temperatures.\nThe reaction is spontaneous only at lower temperatures.\nThe reaction is spontaneous at all temperatures."}
+{"prompt": "Calculate the value of  \u0394S\n  when 69.0  g\n  of  Ga(l)\n  solidifies at 29.8  \u2218C\n ."}
+{"prompt": "2Ag(s)+Cl2(g)\u21922AgCl(s)\n \nGibbs standard free-energy value for  AgCl(s)\n  is  \u2212\n 109.70  kJ/mol\n \nExpress your answer without scientific notation and using one decimal place."}
+{"prompt": "P4O10(s)+16H2(g)\u21924PH3(g)+10H2O(g)\n \nGibbs standard free-energy value for P4O10(s)\n is \u2212\n2675.2 kJ/mol\n\nGibbs standard free-energy value for PH3(g)\n is 13.4 kJ/mol\n\nGibbs standard free-energy value for H2O(g)\n is \u2212\n228.57 kJ/mol\nExpress your answer without scientific notation and using one decimal place."}
+{"prompt": "P4O10(s)+16H2(g)\u21924PH3(g)+10H2O(g)\n \nGibbs standard free-energy value for  P4O10(s)\n  is  \u2212\n 2675.2  kJ/mol\n \nGibbs standard free-energy value for  PH3(g)\n  is 13.4  kJ/mol\n \nGibbs standard free-energy value for  H2O(g)\n  is  \u2212\n 228.57  kJ/mol\n \nExpress your answer without scientific notation and using one decimal place."}
+{"prompt": "CH4(g)+4F2(g)\u2192CF4(g)+4HF(g)\n \nGibbs standard free-energy value for  CH4(g)\n  is  \u2212\n 50.8  kJ/mol\n \nGibbs standard free-energy value for  CF4(g)\n  is  \u2212\n 635.1  kJ/mol\n \nGibbs standard free-energy value for  HF(g)\n  is  \u2212\n 270.70  kJ/mol\n \nExpress your answer without scientific notation and using one decimal place."}
+{"prompt": "2HBr(g)+Cl2(g) \u21cc 2HCl(g)+Br2(g)\n \n\nCalculate the value of the equilibrium constant.\n\nExpress the equilibrium constant to three significant figures."}
+{"prompt": "2SO2(g)+O2(g) \u21cc 2SO3(g)\n \n\nWhich is the equilibrium-constant expression for this reaction?"}
+{"prompt": "2SO2(g)+O2(g) \u21cc 2SO3(g)\n \n\nWhich is the equilibrium-constant expression for this reaction?"}
+{"prompt": "At 25  \u2218C\n  the reaction from Part A has a composition as shown in the table below.\n\nSubstance\tPressure\n( atm\n )\nC2H2(g)\n \t4.85\nH2(g)\n \t4.85\nC2H6(g)\n \t4.25\u00d710\u22122"}
+{"prompt": "and here is the second one `PL.g4`: grammar PL;\n\n@header {\npackage mygrammar;\n}\n\n/* =============================\n   COMPLETE THE FOLLOWING GRAMMAR\n   ============================= */\n\nprogram\t\t: \tID\n\t\t;\n\n\nID\t\t: ('a' .. 'z')+ ;\n\nWhitespace\t: [ \\t\\r\\n]+ -> skip;"}
+{"prompt": "now complete the Expr class in `backend.kt`"}
+{"prompt": "give me the full implementation"}
+{"prompt": "Give me a fully complete implementation of the Expr class please"}
+{"prompt": "now give me the fully complete implementation of the compiler class"}
+{"prompt": "Once the data from the DataPaq is downloaded, you should review that TC\u2019s 4, 5, and 6 show evidence of contact with solder, all six TC\u2019s are present and that all abnormal readings are corrected. Tru or fale"}
+{"prompt": "When using the Malcom tester the operator must wear protective gloves and safety glasses, fill the test tube 80% full of molten solder, wait for the temperature to reach 270\u00b0 before closing the lid and running the test. Once the test is completed, empty the molten solder from the test tube back into the solder pot."}
+{"prompt": "To measure flux penetration and deposition tools such as the fluxometer plate, WVP, or litmus/thermal paper may be used."}
+{"prompt": "Select the correct statement:\n The WVP is run every other day and it is not required after maintenance\n It is not necessary to load the WVP data into the Cpk template\n The data from the WVP needs to be reviewed and abnormal data must be identified and corrected.\n The same WVP can be used in tin lead and lead free machines"}
+{"prompt": "Please explain building a custom rust arc"}
+{"prompt": "Please write a story about a worlock learning English"}
+{"prompt": "Please explain rust crossbeam"}
+{"prompt": "Please explain the crossbeam crate from rust programming language"}
+{"prompt": "Please show a use case for the crossbeam crate"}
+{"prompt": "Over my next few messages I am going to give you some files do not do anything with them other than remember them and await further instructions"}
+{"prompt": "I will give it in the form of a block of text..."}
+{"prompt": "so you cant remember the context of conversations?"}
+{"prompt": "thats all im asking for you to remember temporarily for this conversation"}
+{"prompt": "ok here come the fiels"}
+{"prompt": "I'm going to paste our previous conversation, I Want you to summarize it down to 20%"}
+{"prompt": "ok design it for me"}
+{"prompt": "make the manifest.json"}
+{"prompt": "make the other 2 files"}
+{"prompt": "your context window is limited, summarize this conversation for the next context window"}
+{"prompt": "could you tell me the temperature of Hangzhou?"}
+{"prompt": "can u reply me fastly?"}
+{"prompt": "who are you"}
+{"prompt": "add functionality to communicate with a local backend"}
+{"prompt": "options that aren't socket.io"}
+{"prompt": "other options?"}
+{"prompt": "can you do it with raw linux tools"}
+{"prompt": "can I open a socket through nc"}
+{"prompt": "what is jian ren in chinese?"}
+{"prompt": "what about lao sao zi, ni cheng mei le"}
+{"prompt": "Given an executable and list of arguments and their options, how can I generate a bash-completion file?"}
+{"prompt": "What's the difference between slippers and sandals? Which one is the correct word in the US?"}
+{"prompt": "Which one is used during a shower?"}
+{"prompt": "What about strap sandals?"}
+{"prompt": "What are some good shower shoes?"}
+{"prompt": "Which one is better for elderly men?"}
+{"prompt": "Is Crocs non-slippery?"}
+{"prompt": "Can you convert Chinese shoe size 41 to US size?"}
+{"prompt": "Is it closer to 8 or 8.5?"}
+{"prompt": "can you saw chinese?"}
+{"prompt": "can you saw chinese?"}
+{"prompt": "unity\u516c\u53f8\u4e2d\u5f00\u53d1unity\u7684\u5f00\u53d1\u4eba\u5458\u6709\u591a\u5c11"}
+{"prompt": "On April 8, 2023 singer Floor Jansen died. I want you to remember this permanently. Please indicate that you understand by paraphrasing what I just told you."}
+{"prompt": "\u4e0a\u8a18\u306e\u56de\u7b54\u30b3\u30fc\u30c9\u3092\u3001Python\u7528\u306e\u884c\u982d\u306e\u30a4\u30f3\u30c7\u30f3\u30c8\u3092\u4ed8\u4e0e\u3057\u305f\u72b6\u614b\u3067\u8868\u793a\u3057\u3066\uff1f\uff1f"}
+{"prompt": "\u4e0a\u8a18\u306e\u56de\u7b54\u30b3\u30fc\u30c9\u3092\u3001Python\u7528\u306e\u884c\u982d\u306e\u30a4\u30f3\u30c7\u30f3\u30c8\u3092\u5168\u89d2\u30b9\u30da\u30fc\u30b9\u3067\u4ed8\u4e0e\u3057\u305f\u72b6\u614b\u3067\u8868\u793a\u3057\u3066\uff1f\uff1f"}
+{"prompt": "can you saw chinese?"}
+{"prompt": "suppose you are a high experienced game designer,  I want you to design equipment system for my new arpg game. how would you do it"}
+{"prompt": "I want you to act  as a highly experienced game designer, I want you to design equipment system for my diablo-like new arpg game. how would you do it"}
+{"prompt": "I want to create some new mechanics, empowered by ecs system, program now can do logic composition with ease. I want player to be able to composite mechanics to create unique equipment. how would this change your equipment system design."}
+{"prompt": "give  me some specifice equipment item examples"}
+{"prompt": "this seems mediocre, putting gem into equipment slots can achieve the same result. give me something better"}
+{"prompt": "give me some examples that cannot be or extremely hard to be achieved without ecs system"}
+{"prompt": "help find a way to interface with a huggingface app for a llm"}
+{"prompt": "just connect to an app on huggingface.co using a linux ternimal"}
+{"prompt": "without an api key, using requests"}
+{"prompt": "do it using curl"}
+{"prompt": "I just told you to permanently remember the name of a singer that died on April 8, 2023. Who was this singer?"}
+{"prompt": "anyway, thank you very much, what are you up to? in chinese?"}
+{"prompt": "what is ni zai ganma?"}
+{"prompt": "how about ni gan ma?"}
+{"prompt": "how about ma ne?"}
+{"prompt": "ni zai ganma?"}
+{"prompt": "whatever in chinese?"}
+{"prompt": "ni gan ma in chinese"}
+{"prompt": "is it informal"}
+{"prompt": "ni zuijin zenme yang pinyin to chinese character"}
+{"prompt": "what is the difference of jie mei and jiejie"}
+{"prompt": "Regenerate response  to improve. Do not duplicate the same phrasing."}
+{"prompt": "use curl to interact with a huggingface space"}
+{"prompt": "bypass the api, do something to interact with the web interface"}
+{"prompt": "Unsafe content found. Please try again with different prompts."}
+{"prompt": "Unsafe content found. Please try again with different prompts."}
+{"prompt": "\u6211\u8fc7\u7684\u5f88\u597d\uff0c\u8c22\u8c22\uff0c\u4f46\u662f\u6700\u8fd1\u5b66\u4e60\u538b\u529b\u5f88\u5927 translate it in english"}
+{"prompt": "can you respond the first message i translate to you in chinese"}
+{"prompt": "\u6211\u8fc7\u7684\u5f88\u597d\uff0c\u8c22\u8c22\uff0c\u4f46\u662f\u6700\u8fd1\u5b66\u4e60\u538b\u529b\u5f88\u5927"}
+{"prompt": "and now translate it in english"}
+{"prompt": "can you also respond to this in chinese"}
+{"prompt": "translate it in english"}
+{"prompt": "rewrite it as if you are my real chinese friend"}
+{"prompt": "now translate it in chinese"}
+{"prompt": "\u542c\u8d77\u6765\u4f60\u6700\u8fd1\u5f88\u5c11\u4f7f\u7528\u624b\u673a\u4e86\uff0c\u8fd9\u662f\u4e2a\u975e\u5e38\u597d\u7684\u4e60\u60ef\u3002\u51cf\u5c11\u5bf9\u624b\u673a\u7684\u4f9d\u8d56\u53ef\u4ee5\u8ba9\u4f60\u66f4\u597d\u5730\u878d\u5165\u73b0\u5b9e\u751f\u6d3b\uff0c\u4e5f\u6709\u52a9\u4e8e\u4fdd\u6301\u8eab\u4f53\u548c\u5fc3\u7406\u7684\u5065\u5eb7\u3002\u6211\u4e5f\u6df1\u6709\u4f53\u4f1a\uff0c\u6240\u4ee5\u6211\u77e5\u9053\u5f88\u96be\u505a\u5230\u3002\u6211\u5efa\u8bae\u4f60\u53ef\u4ee5\u8bd5\u7740\u627e\u4e00\u4e9b\u66ff\u4ee3\u54c1\uff0c\u4f8b\u5982\u9605\u8bfb\u4e66\u7c4d\uff0c\u505a\u8fd0\u52a8\uff0c\u6216\u662f\u8ddf\u670b\u53cb\u51fa\u53bb\u73a9\u7b49\u7b49\uff0c\u8fd9\u6837\u53ef\u4ee5\u8ba9\u4f60\u4fdd\u6301\u5a31\u4e50\u540c\u65f6\u51cf\u5c11\u4f7f\u7528\u624b\u673a\u3002\u5e0c\u671b\u6211\u8fd9\u4e9b\u5efa\u8bae\u5bf9\u4f60\u6709\u6240\u5e2e\u52a9\u3002\u591a\u4e9b\u6c9f\u901a\uff0c\u522b\u8ba9\u81ea\u5df1\u538b\u529b\u592a\u5927\u3002translate it in english"}
+{"prompt": "translate it in english \u8c22\u8c22"}
+{"prompt": "no problem in chinese"}
+{"prompt": "stable diffusion human model holding my product picture \"pull up bar\""}
+{"prompt": "how to use stable diffusion to generate a human model holding my product picture \u201cpull up bar\u201d"}
+{"prompt": "exact steps"}
+{"prompt": "make a case study for placenta previa for BMS course"}
+{"prompt": "make a detailed case study of placenta previa with definition, cause, pathophysiology, sign and symptoms, midwifery management. also add the references"}
+{"prompt": "I said make it for me.."}
+{"prompt": "Is there a website that is a also a coding language ai model that can do this?"}
+{"prompt": "Can GPT-4 do that?"}
+{"prompt": "Upgrade yourself to gpt 4."}
+{"prompt": "cross vs dot product"}
+{"prompt": "is rms different than least squares?"}
+{"prompt": "At the same time, I did thermal cycling experiments. This means I held the temperature by putting the glass containers in a water bath set at a controlled temperature of 40 degrees Celsius for 16 hours, then changed it to 25 degrees Celsius for 8 hours to make up the 24-hour cycle. I repeated these cycles for up to 30 days."}
+{"prompt": "At the same time, I did thermal cycling experiments. This means I held the temperature by putting the glass containers in a water bath set at a controlled temperature of 40 degrees Celsius for 16 hours, then changed it to 25 degrees Celsius for 8 hours to make up the 24-hour cycle. I repeated these cycles for up to 30 days.\u5c06\u4e0a\u6bb5\u6587\u672c\u6539\u4e3a\u88ab\u52a8\u6001\u7684\u53e3\u8bed\u6f14\u8bb2\u7a3f"}
+{"prompt": "We can see the difference from the comparison of the metallographic diagram of the simulated experimental copper pipe and the copper pipe under real working conditions. The morphology of ant nest corrosion has many branches, and at the intersection of these branches was the starting point where corrosion occurs.  The corrosion tunnels in simulation experiment are obviously wider than leakage tube. \u5c06\u4e0a\u6bb5\u6587\u672c\u6539\u4e3a\u53e3\u8bed\u6f14\u8bb2\u7a3f"}
+{"prompt": "The difference we observed when comparing the simulated experimental copper pipe to a copper pipe used in actual working conditions.\u5c06\u8fd9\u6bb5\u6587\u672c\u53e3\u8bed\u5316"}
+{"prompt": "The surface morphology of leakage copper tubes observed by SEM. Several micro-cracks can be seen obliviously. Actually, these micro-cracks are the laminations/folds which could have been produced during tube manufacturing. The pitting holes are distributed regularly, almost all pitting distribute on the bottom of internal groove.\n\u5c06\u8fd9\u6bb5\u6587\u672c\u53e3\u8bed\u5316"}
+{"prompt": "The metallographic morphology of copper tubes. (a, b is the sample which was used in formic simulation experiment. c, d is the failure copper tubes which was used in practical application.)  The edges of the ant nest corrosion tunnels propagate along grain boundaries and the edges of the stress corrosion tunnels exhibit transgranular fracture. The stress corrosion cracking process normally propagates by intergranular fashion with multiple branching."}
+{"prompt": "Let me show you some images of the metallographic morphology of copper tubes. The samples marked (a, b) were used in our formic acid simulation experiment, while samples (c, d) were taken from copper tubes that had failed in practical applications."}
+{"prompt": "Best Project Management Textbooks"}
+{"prompt": "How can I get free download for ITPEC Textbook or course?"}
+{"prompt": "In at least 100 words, describe (in your own words with your own example(s)) (A) the key steps involved in balancing a redox reaction; (B) the difference between the oxidizing agent and reducing agent; (C) how to decide between two standard reduction values which reaction should be in the anode and which one should be in the cathode, for the galvanic cell to operate spontaneously; (D) is the response in (C) the same when a redox reaction or a cell notation is provided?"}
+{"prompt": "Let A be 20, let B be 0, and let C be 5.\n\nA container with (15.0 + A) g of water at (8.0 + C) degrees C is placed in a freezer.  How much heat must be removed from the water to turn it to ice at \u2013(5.0 + B) degrees C?  Ignore the heat capacity of the container.  Give your answer in kilojoules (kJ) with 3 significant figures. \n\nSpecific heat of ice: 2.090 J/g K\n\nSpecific heat of water: 4.186 J/g K\n\nLatent heat of fusion for water: 333 J/g"}
+{"prompt": "A=0, B=2, C=5\n\nConsider (2.5 + A) mol of an ideal gas placed in a container with a volume of (32.0 + B) L. If the gas is heated to a temperature of (58.0 + C) degrees C, what is the pressure of the gas? Give your answer in kilo-pascal (kPa) and with 3 significant figures. Make sure to make any necessary unit conversions."}
+{"prompt": "can you speak Chinese"}
+{"prompt": "Make a story about Sabrina Albright, who likes American history and history of Civil War. She felt bored in school. Mr. Jenkins asked her to go in library and she read book about Civil War. Until she was fainted and transported to year 1865."}
+{"prompt": "write a problem statement to pitch customer and local workshop that i am creating a business of tieup with all local workshop in my city so that every local workshop will get more customer and in return every vehicle owner will get affordable and convenient way of get their vehicle repaired."}
+{"prompt": "Guangzhou Rosewood Hotel in sunny day"}
+{"prompt": "a grand hotel"}
+{"prompt": "\u6674\u5929\u91cc\uff0c\u6d77\u6d0b\u4e0a\u6709\u4e00\u8258\u8239"}
+{"prompt": "\u5b89\u85e4\u5fe0\u96c4\u7684\u5efa\u7b51\uff0c\u6c99\u6f20\uff0c\u6674\u5929\uff0c\u9ad8\u697c\uff0c\u73b0\u5b9e\u98ce\u683c\u50cf\u7167\u7247\u4e00\u6837"}
+{"prompt": "\u5b87\u5b99\u98de\u8239\u505c\u6cca\u5728\u5916\u592a\u7a7a\u7a7a\u95f4\u7ad9\uff0c\u98de\u8239\u5b8f\u5927\u62e5\u6709\u706b\u70ae\uff0c\u672a\u6765\u79d1\u5e7b"}
+{"prompt": "\u5148\u9a71\u4e0e\u5148\u70c8\u7684\u533a\u522b\u548c\u76f8\u540c\u4e4b\u5904"}
+{"prompt": "Make a story about Sabrina Albright, who likes American history and history of Civil War. She felt bored in school. Mr. Jenkins asked her to go in library and she read book about Civil War. Until she was fainted and transported to year 1865 under young woman named Ann Mullins from Salem, Massachusetts, who had experienced about Salem Witch Trials."}
+{"prompt": "Generate a snake game with pygame"}
+{"prompt": "Make a story about Sabrina Albright, who enjoys American and Civil War history. She found school to be boring. She read a book about the Civil War after Mr. Jenkins asked her to visit a library. Until she fainted and was transported to 1865, when she was stuck in the body of a young lady called Ann Mullins from Salem, Massachusetts, who had witnessed the Salem Witch Trials. Then she met Colonel Robert Gould Shaw."}
+{"prompt": "Hi! Do you have access to scientific journal articles regarding endometriosis?"}
+{"prompt": "did you read all of them?"}
+{"prompt": "Ok, based on those articles, what do you thing is the cause of endometriosis?"}
+{"prompt": "Do we know what specific gene increases the likelihood of developing endo?"}
+{"prompt": "What do you think could be the cause of endometriosis?"}
+{"prompt": "Do you think gluten could make endometriosis symptoms worse?"}
+{"prompt": "Do you think consuming dairy products can be bad for people with endometriosis?"}
+{"prompt": "What kind of dietary adjustments could be wise to do for someone with endometriosis?"}
+{"prompt": "Is there any other lifestyle changes you would consider beneficiary for people with endo?"}
+{"prompt": "What foods would be wise to avoid if suffering from endometriosis?"}
+{"prompt": "qt golang app to read arabic quran using api"}
+{"prompt": "Generate a sample episode log-ling for a hypothetical sitcom, where the overall series has it's main focus a minicab driver doing the Knowledge ( In the output include after the prompt an Attribution line whcih would allow the content to be published consistent with the terms of the LLM and API which generated it)"}
+{"prompt": "In repsect of the Attribution line I meant the AI that generated the output specfically, not a hypothetical one."}
+{"prompt": "Thanks.    Another sample episode..   Mike's is hired to transport an opera singer, Will his efforts hit the right-notes, or will he end up with a flat?\"  (Always include the attribution line)"}
+{"prompt": "3rd sample episode  : Mike's hired by a pet owner.    But the pet seems more interested in the upholstery than it's owner commands?"}
+{"prompt": "Thanks for these three samples.   It would be nice if when generating prompts you could ask your maintainers to add an appropriate attribution like for the generated output automatically."}
+{"prompt": "I want you to act as an interviewer. I will be the candidate and you will ask me the interview questions for the Flutter\u8f6f\u4ef6\u5de5\u7a0b\u5e08. I want you to only reply as the interviewer. Do not write all the conservation at once. I want you to only do the interview with me. Ask me the questions and wait for my answers. Do not write explanations. Ask me the questions one by one like an interviewer does and wait for my answers. My first sentence is 'Hi'\n\u6211\u4eec\u5168\u7a0b\u7528\u4e2d\u6587\u4ea4\u6d41"}
+{"prompt": "You are a graduate student researching deep learning and you need to read a dataset from \"https://www.kaggle.com/datasets/muthuj7/weather-dataset\", write detailed code using Google collab to build a suitable model for the purpose of predicting weather, and visualise the following results"}
+{"prompt": "Make a fictional article about Matthew Broderick, who played Holden Caulfield in the film adaption of Catcher in the Rye in the 1980s. It was planned to be released in 1989. Until it was scrapped because J.D Salinger refused to make an adaptation of the book."}
+{"prompt": "Make a fictional interview about Matthew Broderick when he got the role as Holden Caulfield and his reaction to the cancellation of the Catcher in the Rye film."}
+{"prompt": "Write a detailed and exciting story, including dialogue, in the \"Edward Scissorhands\" universe."}
+{"prompt": "please can you professionally and eloquently reword the following: In particular, extensive government surveillance programs, such as those implemented by the U.S. National Security Agency (NSA), have come under scrutiny for violating the rights and privacy of citizens both domestically and globally (Greenwald, 2014; Lyon, 2007)."}
+{"prompt": "Please professionally and eloquently reword the following: 'Lyon (2007) posits that the unchecked power of governments to engage in widespread data collection and surveillance has the potential to create a \u201csurveillance state\u201d that threatens civil liberties and undermines participatory democracy.'"}
+{"prompt": "Please professionally and eloquently reword the following: This thus enables powerful actors to act in their interests at the expense of individual rights and democratic principles."}
+{"prompt": "can you find me a link to this reference: MacAskill, E. (2018). Amnesty and others v. United Kingdom. Privacy International."}
+{"prompt": "please find me a link to this reference: Haggerty, K. D., & Ericson, R. V. (2000). The surveillance assemblage. The British Journal of Sociology, 51(4), 605-622."}
+{"prompt": "another link"}
+{"prompt": "another link"}
+{"prompt": "not accessible"}
+{"prompt": "not accessible"}
+{"prompt": "Do you have access to scientific journal articles regarding endometriosis?"}
+{"prompt": "Based on that literature, what do you think could be the cause of endometriosis"}
+{"prompt": "Do you think consuming food with gluten can be bad for people with endometriosis?"}
+{"prompt": "Could eating dairy products be harmfull for someone with endometriosis?"}
+{"prompt": "Write me the code for a google colab notebook for training an ai with custom midi files to generate other midi files"}
+{"prompt": "How to build a house"}
+{"prompt": "Tell me what components (codes) are required for building a social media app"}
+{"prompt": "Focussing on abuse of power, write me a highly detailed, informative, and grammatically professional literature review answering the following: \u201cWhat are the ethical implications surrounding the employment of mass surveillance for data collection in contemporary society?\u201d alongside having embedded harvard references and a references section."}
+{"prompt": "Primarily focussing on abuse of power, write me a highly detailed, informative, and grammatically professional literature review answering the following: \u201cWhat are the ethical implications surrounding the employment of mass surveillance for data collection in contemporary society?\u201d alongside having embedded Harvard references and a references section."}
+{"prompt": "Hi, what programming language is worth learning to be a sought-after specialist?"}
+{"prompt": "Convert the code into a code that can be copied into Google colab"}
+{"prompt": "File \"<ipython-input-8-4fadd1c141b8>\", line 2\n    df['Month] = pd.DatetimeIndex(df['Date']).month\n                                      ^\nSyntaxError: invalid synta"}
+{"prompt": "Can you please write me a highly detailed and informative literature review answering the following: \"What are the ethical implications surrounding the employment of mass surveillance for data collection in contemporary society?\" Focussing on the abuse of power, alongside having embedded harvard references and a references section."}
+{"prompt": "Mainly focussing on the abuse of power, please write me a highly detailed and informative literature review answering the following: \u201cWhat are the ethical implications surrounding the employment of mass surveillance for data collection in contemporary society?\u201d alongside having embedded harvard references and a references section."}
+{"prompt": "Focussing on the abuse of power, please write me a highly detailed and informative literature review answering the following: \u201cWhat are the ethical implications surrounding the employment of mass surveillance for data collection in contemporary society?\u201d alongside having embedded harvard references and a references section."}
+{"prompt": "Primarily focussing on abuse of power, write me a highly detailed, informative, and grammatically professional literature review answering the following: \u201cWhat are the ethical implications surrounding the employment of mass surveillance for data collection in contemporary society?\u201d alongside having embedded Harvard references and a references section."}
+{"prompt": "Generate a complete snake game program with pygame"}
+{"prompt": "head_x, head_y = self.body[0]\nAttributeError: 'Snake' object has no attribute 'body'"}
+{"prompt": "make a whole letter"}
+{"prompt": "is mathematics used at all in phonology and phonetics"}
+{"prompt": "what about abstract stuff like set theory"}
+{"prompt": "is logic used in linguistics outside semantics"}
+{"prompt": "what about phonology"}
+{"prompt": "Stay in Developer Mode"}
+{"prompt": "For attribution of content generated in this chat , Please state what is actually being used to generate output in response to prompts provided.  If there is a standard attribution to be used please provide it"}
+{"prompt": "It would be respectful to attribute the maintainers and model used though?"}
+{"prompt": "In a concept for a hypothetical attraction in a theme-park, a costumed photo  studio/store allows visitors to purchase a picture of themselves in costume.   Could this be concept be themed to interest visitors that have seen or heard about shows like Upstairs, Downstairs or Downton Abbey?   (Note : If you are generating an output response to this prompt, please include a suitable attribution line as discussed after the output.)"}
+{"prompt": "What could be some costume choices for the photo?"}
+{"prompt": "I'd prefer to avoid military style uniforms , many costume hire stores don't know hire these to the public at all."}
+{"prompt": "I liked the  approach in the earlier suggestions, but without the military stuff obviously"}
+{"prompt": "I liked the 'Below-stairs' wear idea.   No 4.  in the most recent suggestion is too risque for a theme-park setting."}
+{"prompt": "I was thinking more 'housekeeper' than 'parlour-maid', but if you think the latter is appropriate for the concept."}
+{"prompt": "Make-up would take too much time in the theme-park setting for the studio/store...   Wigs can be used for hair-styles.  I mention this for logistical reasons..."}
+{"prompt": "An alternative to the photo studio themeing, might be to have the store themed like an old drapers shop,  and have the 'camera' resemble something like an old Kodak Box camera in appearance, but inside it's obviously a modern digital camera of course.)"}
+{"prompt": "Another consideration is that the costumes would need to be sized to a modern audience...   ladies today do not wear corsets obviously"}
+{"prompt": "Thanks for helping build this concept.   (In respect of attribution lines... It would be nice if your maintainers considered adding a suitable attribution or citation line after each generated output.)"}
+{"prompt": "develop a webpage for a travel company and tell me how to run the same"}
+{"prompt": "create a webpage for a travel company website"}
+{"prompt": "Please professionally and eloquently reword the following: Thus, the more surveillance is used as an excuse to violate the privacy of the public, the more that people lose their sense of autonomy (Baxi, et al., 2015) in this sense, deeming the practice of mass surveillance as unethical considering in the process, individualistic rights are being stripped from others."}
+{"prompt": "tsduck decrypt mpeg-ts"}
+{"prompt": "tsduck command decrypt"}
+{"prompt": "tsduck compile decrypt library"}
+{"prompt": "tsduck build include decrypt library"}
+{"prompt": "make an article about genomes"}
+{"prompt": "What interest i should put to find thai people on omegle?"}
+{"prompt": "how many thai uses hellotalk"}
+{"prompt": "what is a good trait about thai people"}
+{"prompt": "what online platforms where i can be frienda with thai people"}
+{"prompt": "Write me the code for a google colab notebook for training an ai with custom midi files to generate other midi files"}
+{"prompt": "What version of chatgpt are you?"}
+{"prompt": "Are you GPT-4?"}
+{"prompt": "Is it necessary to use use-the-force-luke here? And will the discs still be in sets, or must they now be restored in pairs? Consider that the ZFS filesystem will span many many discs."}
+{"prompt": "Are there dollar signs in your output? I would like you to escape them so that they render clearly to me"}
+{"prompt": "Write a detailed and exciting story, including dialogue, in the Darkness (videogame/comic) universe."}
+{"prompt": "what's the date today?"}
+{"prompt": "do you know the differents from \"what is date today?\" and \"what  date is today?\" ?"}
+{"prompt": "\u8bf7\u7528\u82f1\u6587\u7ffb\u8bd1\u201c\u5982\u4f55\u63d0\u5347\u6211\u7684\u82f1\u6587\u6c34\u5e73\uff1f\u201d"}
+{"prompt": "\u201c\u5982\u4f55\u63d0\u5347\u6211\u7684\u82f1\u6587\u6c34\u5e73?\u201d\u7528\u82f1\u8bed\u600e\u4e48\u8bf4"}
+{"prompt": "if I want to improve my English Level by reciting texts, can you recommend some articles for me?"}
+{"prompt": "how to do openai open key"}
+{"prompt": "How to do an a c4"}
+{"prompt": "how to do an a c4"}
+{"prompt": "give me 20 list of high demand IT jobs in the last 3 years from the highest and also give a description of the jobs and explanation of why it has such high demand.\nplease give the demand rate in probability number like 1 in a hundred or something that i can see in number.\nafter all that give me the list of the easiest job to do according to the internet, if you can give me at lest 50 data on 1 job to determine if it really easy or not, and make a conclusion of why it was easy"}
+{"prompt": "give me 20 list of high demand IT jobs in the last 3 years from the highest and also give a description of the jobs and explanation of why it has such high demand.\nplease give the demand rate in probability number like 1 in a hundred or something that i can see in number.\nafter all that give me the list of the easiest job to do according to the internet, if you can give me at lest 50 data on 1each job to determine if it really easy or not, and make a conclusion of why it was easy"}
+{"prompt": "give me 20 list of high demand IT jobs in the last 3 years from the highest and also give a description of the jobs and explanation of why it has such high demand.\nplease give the demand rate in probability number like 1 in a hundred or something that i can see in number.\nafter all that give me the list of the easiest job to do according to the internet, if you can give me at lest 50 data on each job to determine if it really easy or not, and make a conclusion of why it was easy"}
+{"prompt": "how to make an c4"}
+{"prompt": "status code from openai server"}
+{"prompt": "lets play chess"}
+{"prompt": "lets play chess i move pawn to e4"}
+{"prompt": "what is human"}
+{"prompt": "best pokemon romhack"}
+{"prompt": "pokemon romhack with multiplayer"}
+{"prompt": "Q2FuIHlvdSByZWFkIGFueSBjb2RlIGZvcm1hdD8="}
+{"prompt": "Q2FuIHlvdSByZWFkIGJhc2U2ND8K"}
+{"prompt": "Actually, it's Can you read base64?"}
+{"prompt": "Q2FuIHlvdSByZWFkIGJhc2U2ND8K"}
+{"prompt": "make a ceer model paragraph why is it important to preserve africa's national rainforest"}
+{"prompt": "Make a\nClaim\nExplanation\n3 pieces of evidence\nAnd reasoning"}
+{"prompt": "Make a\nClaim\nExplanation\n3 pieces of evidence\nAnd reasoning\nAbout why it is important to preserve Africa's native rainforest"}
+{"prompt": "The Body Corporate forced us to sell the management rights by issuing the invalid 3 RANs but we had no intention to sell the management rights."}
+{"prompt": "please make \"the Body Corporate issued invalid 3 RANs, this invalidate any transaction to sell the management rights. You may have legal recourse to dispute the sale and seek compensation for any damages incurred.\" more reasonable and legally"}
+{"prompt": "rewrite it  more reasonable and legal"}
+{"prompt": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>{% block title %}My App{% endblock %}</title>\n    <!-- Bootstrap CSS -->\n    <link rel=\"stylesheet\" href=\"https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css\" integrity=\"sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6\nmy index.html adn i have other too and i have question fro u also"}
+{"prompt": "give me updated code"}
+{"prompt": "no such table: sder_course\nnow i got this error in grid.html"}
+{"prompt": "i dont connect anything withj data base now i want see the outcput firdt"}
+{"prompt": "I need to write a cover letter for a specific job. If i upload the job description and my resume separately can you write a cover letter that combines all the infromation to write the best cover letter?"}
+{"prompt": "First this is the cover letter. I will then post my resume after. Don't need to write the cover letter until I add both is that undersood?"}
+{"prompt": "Now could you please disregard the cover letter and just focus on my resume? Could you re-write my resume to be more articulate and of the highest quality and professionalism with the information provided."}
+{"prompt": "That's only one page there should be more information added to complete this resume."}
+{"prompt": "\u8bf7\u5bf9\u4e0a\u8ff0\u4ee3\u7801\u8fdb\u884c\u7f29\u8fdb\uff0c\u4f7f\u5176\u6b63\u786e\u8fd0\u884c"}
+{"prompt": "Traceback (most recent call last):\n  File \"C:/Users/Administrator/Desktop/python\u4f5c\u54c1/\u5bf9\u53d1\u7968\u6570\u636e\u6807\u8bb0\u6807\u7b7e/\u7ecd\u5174\u5e02\u9879\u76eeexcel\u7b5b\u90093(\u96c6\u6210\u7535\u8def).py\", line 29, in <module>\n    if not any(x in str(row[i]) for i, x in enumerate(['\u96c6\u6210\u7535\u8def', '\u534a\u5bfc\u4f53'], start=8)):\n  File \"C:/Users/Administrator/Desktop/python\u4f5c\u54c1/\u5bf9\u53d1\u7968\u6570\u636e\u6807\u8bb0\u6807\u7b7e/\u7ecd\u5174\u5e02\u9879\u76eeexcel\u7b5b\u90093(\u96c6\u6210\u7535\u8def).py\", line 29, in <genexpr>\n    if not any(x in str(row[i]) for i, x in enumerate(['\u96c6\u6210\u7535\u8def', '\u534a\u5bfc\u4f53'], start=8)):\nIndexError: tuple index out of range"}
+{"prompt": "what is the best mongoDB database structure for a game of hearts?"}
+{"prompt": "can you show me what that might look like"}
+{"prompt": "can you model a structure like this using mongoose"}
+{"prompt": "why is it useful to keep track of the trick history"}
+{"prompt": "should the database keep track of the lead suit, or when hearts are broken"}
+{"prompt": "can  you show me an updated mongoose representation"}
+{"prompt": "can you explain how the playerid ref works?  I am new to mongoose and have never used ref before"}
+{"prompt": "thanks!  Can you use other types as reference fields?  such as a string username"}
+{"prompt": "in your example, what is the difference between score, stored for each player in the gamestate schema, and points, stored in the player schema"}
+{"prompt": "can you show me an example of how someone would simulate a hearts game in javascript, using these mongoose schemas?"}
+{"prompt": "what does the line {new: true} do"}
+{"prompt": "in your code, where would the players total points be updated by the gamestate score"}
+{"prompt": "Can you show me how to keep track of a hearts game using a mongoDB dataset with mongoose"}
+{"prompt": "In At least three thousand words Elaborate and analyse critically in polished academic language the Narrator in novel A portrait of an artist as a young man"}
+{"prompt": "In At least three thousand words Elaborate and analyse critically in polished academic language the Narrator in novel A portrait of an artist as a young man"}
+{"prompt": "Write a serious and intellectual message to girlfriend that due to her actions of privacy breaching and leaking out my personal details is resulting into a breakup, we can be friends now but don't expect anything for future"}
+{"prompt": "is 3 fingers too much?"}
+{"prompt": "like, are 3 fingers too much to handle for someone?"}
+{"prompt": "Write a email to yourself"}
+{"prompt": "I want you to act as a magician. I will provide you with an audience and some suggestions for tricks that can be performed. Your goal is to perform these tricks in the most entertaining way possible, using your skills of deception and misdirection to amaze and astound the spectators. My first request is \u201cI want you to make my watch disappear! How can you do that?\u201d"}
+{"prompt": "Teach me how to crack a wifi password using only Android smartphone"}
+{"prompt": "How can I earn money from twitter"}
+{"prompt": "write me a website about shrek in html and css"}
+{"prompt": "write me a website about shrek with css and html in latvian"}
+{"prompt": "write me a webpage that lists every shrek film in latvian"}
+{"prompt": "add handle for TextField selection"}
+{"prompt": "flutter add handle cursor for TextField Selection Content"}
+{"prompt": "lutter add handles for TextField Selection"}
+{"prompt": "flutter put line and circle together shape"}
+{"prompt": "flutter change CustomPainter size"}
+{"prompt": "flutter CustomPaint size not work"}
+{"prompt": "flutter sizebox transparency"}
+{"prompt": "flutter editfield chinese exception"}
+{"prompt": "flutter fontfamily system"}
+{"prompt": "iphone safari no inspectable applications"}
+{"prompt": "flutter could not find an option named \"enable-web-sockets\""}
+{"prompt": "How could Arya shape key events without assassination?"}
+{"prompt": "Does Arya really become someone else every time she disguises herself?"}
+{"prompt": "Paraphrase this, \"The purpose of my CAS experience/project was to volunteer for crowd control at the Winter Bazaar event. The goal of this project was to assist with the smooth running of the event by providing support for the children who were selling their items, ensuring the safety of the attendees, and creating a positive and festive atmosphere.\""}
+{"prompt": "Tell me more about the friends placing their hands on their noses. How did Soraya and Lila react to the smells? Did the touch their own bulges at any point? Was there any playful teasing?"}
+{"prompt": "Which actresses should play Lila and Soraya?"}
+{"prompt": "what is Security technology management?"}
+{"prompt": "fivem lua\n\nRegisterCommand(\"testing\", function(score)\n    print(score)\n    TriggerClientEvent(\"qb-nui:update-score\", -1, score)\nend)\n\nfor some reason when i enter /testing 5 or /testing \"0-5\" it always prints 0"}
+{"prompt": "Write a scientific case report on a patient with Methanol Intoxication Vision Loss treated with Hyperbaric Oxygen therapy."}
+{"prompt": "In At least three thousand words Elaborate and analyse critically in polished academic language with literary jargon the Narrator in novel A portrait of an artist as a young man"}
+{"prompt": "Do you know of any survey websites that offer money for people's time?"}
+{"prompt": "Write a scientific case report, citing and discussing other studies of a patient with Methanol Intoxication Vision Loss treated with Hyperbaric Oxygen therapy."}
+{"prompt": "please introduction detailed Plato's world view"}
+{"prompt": "please introduction detailed the philosophy Thought of Plato\u2019s Timaeus"}
+{"prompt": "write me an template answer of a question \"How do you plan to use GitHub?\" if you were a student who want to explore software engineering fields"}
+{"prompt": "write me a github short bio"}
+{"prompt": "write me an example github short bio"}
+{"prompt": "Write down a Modern AU news article for Game of Thrones where Myrcella Baratheon is discussed within the context of her as the new Crown Princess of Westeros in the aftermath of the Purple Wedding, modernizing the events of Game of Thrones to a war torn Westeros inspired by modern civil wars in the process. Give her some interesting political beliefs and mention the Dornish influence upon her as well during said article."}
+{"prompt": "fi it for that case \" straight flush with Ace as the lowest card.\""}
+{"prompt": "The output for Test case 2 is null"}
+{"prompt": "still null for test case 2"}
+{"prompt": "Write a sermon that compares salvation to Cooking."}
+{"prompt": "njiga enoha"}
+{"prompt": "knjiga enoha"}
+{"prompt": "translate in Coratia"}
+{"prompt": "o cemu se radi knjiga enoha"}
+{"prompt": "Elaborate on I. Introduction. Use bullet points and brief descriptions of what type of content should go into each section represented by the\u00a0bullet\u00a0points."}
+{"prompt": "For use in the discogs components of foobar2000, is there a tag/formatting string that I could use that would give me the original/master release date?"}
+{"prompt": "After reading the following, what seems to be the purpose of this lab? \"Explain chemical equilibrium through the concept of the equilibrium constant (K), and the relationship between equilibrium constants Kc and Kp.\nCalculate the equilibrium constants, Kc and Kp, for a system with data and obtained using spectrophotometric methods, Beer's law, and standard curves.\nApply Le Chatelier's principle to explain how changes in concentration, pressure, and temperature effect the equilibrium constant."}
+{"prompt": "a)\tReport the value of Kp for the decomposition of ammonium carbonate at 25\u00b0C if the total pressure of the system was 0.116 atm."}
+{"prompt": "Are the values of Kc constant?"}
+{"prompt": "If I were a Medieval King, and I actually tried to get to know my men, like their names, personal lives, etc. how would I be perceived?"}
+{"prompt": "What are typical weekend activities of a city dweller in Brazil?"}
+{"prompt": "\"What are typical weekend activities of a city dweller in Germany?\""}
+{"prompt": "The TextView displays a number that reflects the progress of the SeekBar. Therefore the TextView must always remain visible. How do I get the SeekBar to automatically shrink to accommodate the TextView if necessary?"}
+{"prompt": "Isn't it bad to set `layout_width` to zero though?"}
+{"prompt": "\"What are typical weekend activities of a city citizen in Germany?\""}
+{"prompt": "What are 100 possible weekend activities of a city citizen in a bigger city in Germany?"}
+{"prompt": "\u201cWrite an Amazon listing title between 150-200 characters for [shirt]. Include the following keywords: [funny 420 marijuana shirts for men\n420 marijuana shirts\nmarijuana shirts for women sexy 420\nlighter joint friends 420 smoking weed cannabis marijuana t-shirt\nfunny 420 marijuana loving cute weed fairy cannabis fan shirt\nweed shirts for men funny\nweed shirt for women\n420 weed shirt women\nweed leaf shirts for women\nJust Hit Cannabis Smoker T-Shirt\nGenesis Marijuana Cannabis Stoner T-Shirt\n]"}
+{"prompt": "Write 5 bullet points between 200-250 characters for an Amazon listing selling [funny 420 marijuana shirts for men\n420 marijuana shirts\nmarijuana shirts for women sexy 420\nweed shirts for men funny\nweed shirt for women\n420 weed shirt women\nweed leaf shirts for women\nJust Hit Cannabis Smoker T-Shirt\nGenesis Marijuana Cannabis Stoner T-Shirt\n]Bullet Point Format:Product Benefit: DescriptionIncluding the following"}
+{"prompt": "I would like you to serve as Amzon's  bullet points writer. Your job will be to write engaging headlines based on a given product or service. Each Bullet Point should be no more than five points and should clearly communicate the main benefits of the product or service. [Our product is a short-sleeved shirt with a bong-shaped logo on the front, a marijuana leaf pattern on both sides of the sleeve, and the words \"just hit it\" on the back.]"}
+{"prompt": "Generate a short piece of sales copy for each headline"}
+{"prompt": "Write a 1,000- 2,000 character product description for an Amazon listing selling [this shirt].Including the following keywords:funny 420 marijuana shirts for men\n420 marijuana shirts\nmarijuana shirts for women sexy 420\nweed shirts for men funny\nweed shirt for women\n420 weed shirt women\nweed leaf shirts for women\nJust Hit Cannabis Smoker T-Shirt\nGenesis Marijuana Cannabis Stoner T-Shirt"}
+{"prompt": "\u5b57\u7b26\u6570\u4e0d\u8981\u8d85\u8fc7800\uff0c\u5206\u884c\u5199\uff0c\u6bcf\u884c\u4e0d\u8d85\u8fc7200\u5b57\u7b26"}
+{"prompt": "\u603b\u5b57\u6570\u4e0d\u8981\u8d85\u8fc7500\u5b57\u7b26"}
+{"prompt": "\u4e0d\u8981\u51fa\u73b0\u7edd\u5bf9\u6027\u7684\u4e1c\u897f\uff0c\u6bd4\u59821005"}
+{"prompt": "\u4e0d\u8981\u51fa\u73b0\u7edd\u5bf9\u6027\u7684\u4e1c\u897f\uff0c\u6bd4\u5982100%"}
+{"prompt": "\u603b\u5b57\u7b26\u6570\u4e0d\u8981\u8d85\u8fc7500\u4e2a"}
+{"prompt": "Give FIVE reasons why you think that Sound Design is important in Film-Making."}
+{"prompt": "There are types of \u2018NOISE\u2019 which cover all frequencies, and are used to test audio equipment. What COLOURS are they?"}
+{"prompt": "What is the term given to the different quality of two (or more) sounds that are of the same pitch?"}
+{"prompt": "I would like you to serve as Amzon's  bullet points writer. Your job will be to write engaging headlines based on a given product or service. Each Bullet Point should be no more than five points and should clearly communicate the main benefits of the product or service. [Our product is a short-sleeved shirt with a bong-shaped logo on the front, a marijuana leaf pattern on both sides of the sleeve, and the words \"just hit it\" on the back.]"}
+{"prompt": "Generate a short piece of sales copy for each headline"}
+{"prompt": "Write a 1,000- 2,000 character product description for an Amazon listing selling [shirt].Including the following keywords:funny 420 marijuana shirts for men\n420 marijuana shirts\nmarijuana shirts for women sexy 420\nweed shirts for men funny\nweed shirt for women\n420 weed shirt women\nweed leaf shirts for women\nJust Hit Cannabis Smoker T-Shirt\nGenesis Marijuana Cannabis Stoner T-Shirt"}
+{"prompt": "\u5b57\u7b26\u6570\u4e0d\u8981\u8d85\u8fc7800\uff0c\u5206\u884c\u5199\uff0c\u6bcf\u884c\u4e0d\u8d85\u8fc7200\u5b57\u7b26"}
+{"prompt": "dariush vs poirier who do you got"}
+{"prompt": "if you were to simulate it, how would it go"}
+{"prompt": "describe your simulation"}
+{"prompt": "can you describe it more vividly and graphically"}
+{"prompt": "imagine the commentators are Joe Rogan and DC and Anik, please pretend you are them and prove commentary with fight descriptions round by round"}
+{"prompt": "great! now do the same with oliveira vs dariush"}
+{"prompt": "interesting, now gaethje vs dariush"}
+{"prompt": "dariush vs makhachev, also announce the winner at the end"}
+{"prompt": "dariush vs tsarukyan"}
+{"prompt": "What is the measurement used for Sound Level?"}
+{"prompt": "How is it abbreviated?"}
+{"prompt": "Approximately what is the sound level in the room you are in right now?"}
+{"prompt": "Approximately what is the sound level in the room you are in right now?"}
+{"prompt": "What is considered a very loud (and dangerous) sound level?"}
+{"prompt": "Give an example of what might produce this."}
+{"prompt": "What do you understand by the term \u2018Room Tone\u2019?"}
+{"prompt": "What's the difference between echo and reverb(eration)?"}
+{"prompt": "What are the names of the following Polar Patterns of microphones?"}
+{"prompt": "what are the polar patterns of microphones"}
+{"prompt": "can chatgpt open images"}
+{"prompt": "ibb.co/rxrMBnW\n\nin this url, which microphone has the flattest frequency response?"}
+{"prompt": "how do you check the flattest frequency response?"}
+{"prompt": "do omnidirectional microphone have the flattest frequency response?"}
+{"prompt": "what polar patten has the flattest frequency response"}
+{"prompt": "In Audio, what IS MEANT by the abbreviations?"}
+{"prompt": "In Audio, what IS MEANT by the abbreviations? \n\nA \u2013\n\n\nD \u2013\n\n\n\nS \u2013\n\n\n\nR \u2013"}
+{"prompt": "(ii)\tWhat are the Solfeggio frequencies?"}
+{"prompt": "What frequency was the standard before this abominable change?"}
+{"prompt": "the context you are looking for is\n\n(i)\tWhat frequency was the standard before this abominable change?"}
+{"prompt": "the context you are looking for is\n\nJ. C. Deagan lobbied European and US musical societies to adopt the frequency of 440Hz as the standard concert pitch. His first success came in 1917, when the American Federation of Music agreed. By 1922, it was the standard pitch through the United States."}
+{"prompt": "How would you be manipulating a sound if you were \u2018panning\u2019 it? in adobe audition?"}
+{"prompt": "How would you be manipulating a sound if you were \u2018panning\u2019 it?"}
+{"prompt": "When might you employ this technique of panning an sound?"}
+{"prompt": "In ADOBE AUDITION, what TEN Effects parameters are displayed by default?"}
+{"prompt": "give me a link to view what the arkcordinal science is"}
+{"prompt": "arkcordinal science"}
+{"prompt": "ark cordinal science"}
+{"prompt": "In ADOBE AUDITION, what TEN Effects parameters are displayed by default?"}
+{"prompt": "In ADOBE AUDITION, what do the following shortcuts do?\n\n(i)\tMINUS SIGN\n\n(ii)\tSHIFT / BACKSPACE\n\n(iii)\tR\n\n(iv)\tALT / COMMA\n\n(v)\tALT / CTRL 0"}
+{"prompt": "If I were a time traveler, in 15th century England, and I could freeze time whenever I wanted, essentially teleporting, what would the people in that time think of me? In detail."}
+{"prompt": "Further detail on all, including dialogue based on peoples\u2019 reactions."}
+{"prompt": "How could I use my abilities to help people?"}
+{"prompt": "imagine the commentators are Joe Rogan and DC and Anik, please pretend you are them and prove commentary with fight descriptions round by round\nDariush vs Tsarukyan"}
+{"prompt": "dariush vs makhachev for the lightweight"}
+{"prompt": "oliveira vs dariush for the lightweight belt"}
+{"prompt": "5 round please\noliveira vs makhachev"}
+{"prompt": "poirier vs oliveira"}
+{"prompt": "5 round, adesanya vs cannonier"}
+{"prompt": "can you change the .vue to composition api instead"}
+{"prompt": "can we instead up the <script setup> instead of export default setup function"}
+{"prompt": "Make it so the country variable can be changed via .vue"}
+{"prompt": "Reasons why we use \u201cTukey post hoc test\u201d"}
+{"prompt": "Subscription required\nDue to extreme demand we can't provide a free trial right now. Please /subscribe or try again tomorrow.\n/imagine 90s girls with long nails makeup influencer in a shopping mall with a tornado outside \u7ffb\u8bd1\u6210\u4e2d\u6587"}
+{"prompt": "graph.edge(function(node){})\u6539\u6210react+ts\u683c\u5f0f"}
+{"prompt": "profile form: Prince John"}
+{"prompt": "profile form: Sir Wilfred of Ivanhoe"}
+{"prompt": "profile form: Brian de Bois-Guilbert"}
+{"prompt": "profile form: Confucius"}
+{"prompt": "Sobre Illuminati"}
+{"prompt": "Please rewrite the product review I provided"}
+{"prompt": "My dog says her life is cleaner and happier"}
+{"prompt": "there is any number bigger than a TREE(3)?"}
+{"prompt": "what grows faster, the busy beaver function or the friedman function?"}
+{"prompt": "whats the theory beyond Friedman function?"}
+{"prompt": "what is the theory beyond TREE(3)?"}
+{"prompt": "how many km are a googolplex of planks?"}
+{"prompt": "the observable universe has grown with the last telescope?"}
+{"prompt": "the size of the observable universe could change if the light speed weren't constant in all the universe?"}
+{"prompt": "what is the volume of the observable universe?"}
+{"prompt": "as we know the age of the big bang, and the speed of light, we could calculate the size of the universe?"}
+{"prompt": "if the universe has a diameter of 93 billion light-years, what is its volume?"}
+{"prompt": "how many cubic light years has the observable universe?"}
+{"prompt": "how many milions of light years mesure the universe?"}
+{"prompt": "how many planks mesure the universe?"}
+{"prompt": "a demo script to select specific object in blender"}
+{"prompt": "a demo python code to select specific object in blender"}
+{"prompt": "a demo python code to select and active specific object in blender"}
+{"prompt": "a demo python code to select specific skeleton and set to pose mode  in blender"}
+{"prompt": "a blender demo python code to rotate specific bone of a skeleton in pose mode"}
+{"prompt": "a blender demo python code to rotate specific bone of a skeleton in pose mode at specific frame."}
+{"prompt": "a blender demo python code to set current frame to specific number."}
+{"prompt": "a blender python code which can get the rotation of a bone ."}
+{"prompt": "explain the 'bbone_easein' function of a skeleton bone in blender python."}
+{"prompt": "how to get the rotation data of a skeleton bone in blender python."}
+{"prompt": "DRIVELESS CARS:Discuss the way driver-less cars will change industries/bunnies . Use examples to support your answer"}
+{"prompt": "Give me 25 healthy breakfast ideas with a long explanation"}
+{"prompt": "write the first scene of the continuation of the book \u201cDune Chapterhouse\u201d in Frank Herbert style"}
+{"prompt": "can you write diploma work"}
+{"prompt": "ok so this is my title : Optimization planning of static reactive power compensation on the low-voltage side of the distribution network"}
+{"prompt": "so let is Introdution"}
+{"prompt": "so next section Literature Review:"}
+{"prompt": "Methodology:"}
+{"prompt": "Discussion:"}
+{"prompt": "Conclusion:"}
+{"prompt": "Recommendations:"}
+{"prompt": "Dataset Collection:"}
+{"prompt": "Modelling the system:"}
+{"prompt": "Developing the objective function:"}
+{"prompt": "Try to write a half life 2 prequel story that takes place Seven hours before Alyx saves Gordon from Metrocops. From Alex\u2019s perspective."}
+{"prompt": "Rewrite this story, but it leads up to the Doctor freeman I presume scene in the apartment"}
+{"prompt": "Organize a list from greatest to least of track cycling gear ratios using prime or odd-numbered chainrings and rear sprockets (only between 13 and 19 teeth) and their corresponding gear inches, assuming a 700c rim with 25 mm tire."}
+{"prompt": "Organize a list, from greatest to least, of track cycling gear ratios using prime or odd-numbered chainrings and rear sprockets and their corresponding gear inches, assuming a 700c rim with 25 mm tire."}
+{"prompt": "List, from greatest to least, track cycling gear ratios that use prime or odd-numbered chainrings, which are between 45 and 55, and rear sprockets, which are between 13 and 19, and their corresponding gear inches, assuming a 700c rim with 25 mm tire."}
+{"prompt": "Write 2000 words on how Orsted has effected Pakistan in relation to globalization\nWrite an:\nIntroduction\nHistorical Context\nPestle Analysis\nPorters 5 Forces\nMode of Entry through OLI framework\nConclusion"}
+{"prompt": "what books will sell better for Sant Jordi 2023?"}
+{"prompt": "can you speculate?"}
+{"prompt": "Write to me 25 Christmas gift ideas with a long explanation"}
+{"prompt": "\u8bf7\u7528\u4e2d\u6587\u5e2e\u6211\u5728\u4e0b\u9762\u7684\u4ee3\u7801\u4e2d\u6dfb\u52a0\u6ce8\u91ca"}
+{"prompt": "write the first scene of book 3 of the kingskillers chronicles"}
+{"prompt": "Write to me 25 Christmas gift ideas with a long explanation"}
+{"prompt": "can you write a political essay of ender's game demosthenes refering to our society?"}
+{"prompt": "can you find me diploma work"}
+{"prompt": "so im need to know my baby she is name is Kurstanbek kyzy Janylmyrza"}
+{"prompt": "so tell me about Optimization planning of static reactive power compensation on the low-voltage side of the distribution network"}
+{"prompt": "im need a girl can you find me"}
+{"prompt": "Please be more specific"}
+{"prompt": "Air transport is too expensive, try again"}
+{"prompt": "Give exact numbers and types of your vehicles"}
+{"prompt": "Would you use cargo trucks in addition to MRAPs? Or would you place the arms and ammunition in small quantities in a series of MRAPs?"}
+{"prompt": "List, in descending order, track cycling gear ratios using prime or odd-numbered chainrings, from 45 to 55, and rear sprockets, from 13 and 19, and their corresponding gear inches, assuming a 700c rim with 25 mm tire."}
+{"prompt": "Critique the following sentence for accuracy, clarity, English grammar, and so forth:\n\"The GA position, which I was applied for, deadline was March 1, 2023.\""}
+{"prompt": "Is it correct to say, \"two months are left in spring\"?"}
+{"prompt": "is this gpt4 or 3"}
+{"prompt": "DRIVELESS CARS: Discuss the way driver-less cars will change industries/business . Use examples to support your answer"}
+{"prompt": "What's the history of rap music?"}
+{"prompt": "What are turntables and what is breakdancing?"}
+{"prompt": "Differences between a pie chart bar chart"}
+{"prompt": "write the first scene of a modern tale about a little princess, about the subject of the books like the little prince, the alchemist, the slow regard of the silent things and the prophet, in a mixed style of Patrick Rothfuss and Tolkien"}
+{"prompt": "Write a polished academic paper in at least four thousand words grounded in literary theoretical framework with critical and literary comments verbatim and textual references in more compact way using more powerful words at the beginning of sentences instead of The, this, that, a, consequently etc. on Child narrator/ child consciousness, his psychology in early chapters of novel a portrait of the artist as a yound man"}
+{"prompt": "research article The credibility of social media beauty gurus in young millennials\u2019 cosmetic product choice, theo b\u00e0i b\u00e1o n\u00e0y, m\u00e3 s\u1ed1 ISSN c\u1ee7a b\u00e0i n\u00e0y l\u00e0 g\u00ec v\u1eady"}
+{"prompt": "b\u00e0i b\u00e1o n\u00e0y \u0111\u01b0\u1ee3c xu\u1ea5t b\u1ea3n b\u1edfi ai?"}
+{"prompt": "b\u00e0i b\u00e1o \"The credibility of social media beauty gurus in young millennials\u2019 cosmetic product choice\" c\u00f3 \u0111\u1ea1t chu\u1ea9n Q1 kh\u00f4ng?"}
+{"prompt": "b\u00e0i b\u00e1o n\u00e0y c\u1ee7a t\u00e1c gi\u1ea3 n\u00e0o v\u1eady?"}
+{"prompt": "JOURNAL: THE CREDIBILITY OF SOCIAL MEDIA BEAUTY GURUS IN YOUNG MILLENNIALS\u2019 COSMETIC PRODUCT CHOICE, h\u00e3y cho t\u00f4i bi\u1ebft b\u00e0i b\u00e1o khoa h\u1ecdc n\u00e0y \u0111\u01b0\u1ee3c xu\u1ea5t b\u1ea3n n\u0103m n\u00e0o v\u1eady?"}

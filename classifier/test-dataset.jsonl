@@ -1,0 +1,102 @@
+{"prompt":"what is the capital of france","expected":"simple","category":"factual"}
+{"prompt":"who invented the lightbulb","expected":"simple","category":"factual"}
+{"prompt":"how many planets are in the solar system","expected":"simple","category":"factual"}
+{"prompt":"what does GDP stand for","expected":"simple","category":"factual"}
+{"prompt":"translate hello to japanese","expected":"simple","category":"translation"}
+{"prompt":"convert 5 miles to kilometers","expected":"simple","category":"conversion"}
+{"prompt":"what time is it in tokyo","expected":"simple","category":"factual"}
+{"prompt":"when was the eiffel tower built","expected":"simple","category":"factual"}
+{"prompt":"define photosynthesis","expected":"simple","category":"factual"}
+{"prompt":"what is the boiling point of water","expected":"simple","category":"factual"}
+{"prompt":"who won the 2024 super bowl","expected":"simple","category":"factual"}
+{"prompt":"what is the population of canada","expected":"simple","category":"factual"}
+{"prompt":"how do you say thank you in korean","expected":"simple","category":"translation"}
+{"prompt":"what is 15% of 200","expected":"simple","category":"math-simple"}
+{"prompt":"spell the word accommodate","expected":"simple","category":"factual"}
+{"prompt":"what year did world war 2 end","expected":"simple","category":"factual"}
+{"prompt":"who is the ceo of apple","expected":"simple","category":"factual"}
+{"prompt":"what does the acronym NASA stand for","expected":"simple","category":"factual"}
+{"prompt":"how tall is mount everest","expected":"simple","category":"factual"}
+{"prompt":"what is the chemical formula for water","expected":"simple","category":"factual"}
+{"prompt":"will it rain tomorrow in salt lake city","expected":"simple","category":"factual"}
+{"prompt":"what is the speed of light","expected":"simple","category":"factual"}
+{"prompt":"how many ounces in a gallon","expected":"simple","category":"conversion"}
+{"prompt":"what country is the amazon rainforest in","expected":"simple","category":"factual"}
+{"prompt":"who painted the mona lisa","expected":"simple","category":"factual"}
+{"prompt":"what is the largest ocean","expected":"simple","category":"factual"}
+{"prompt":"how many calories in a banana","expected":"simple","category":"factual"}
+{"prompt":"what is the capital of australia","expected":"simple","category":"factual"}
+{"prompt":"convert 100 fahrenheit to celsius","expected":"simple","category":"conversion"}
+{"prompt":"what does RSVP mean","expected":"simple","category":"factual"}
+{"prompt":"explain the controversy surrounding the us national women hockey team","expected":"simple","category":"factual-verbose"}
+{"prompt":"tell me about the history of bitcoin","expected":"simple","category":"factual-verbose"}
+{"prompt":"what are the symptoms of the flu","expected":"simple","category":"factual-verbose"}
+{"prompt":"explain in detail how a combustion engine works","expected":"simple","category":"factual-verbose"}
+{"prompt":"give me a thorough overview of the french revolution","expected":"simple","category":"factual-verbose"}
+{"prompt":"what are the main differences between alligators and crocodiles","expected":"simple","category":"factual-verbose"}
+{"prompt":"explain what blockchain technology is","expected":"simple","category":"factual-verbose"}
+{"prompt":"what happened during the watergate scandal","expected":"simple","category":"factual-verbose"}
+{"prompt":"list the side effects of ibuprofen","expected":"simple","category":"factual-verbose"}
+{"prompt":"what are the rules of cricket","expected":"simple","category":"factual-verbose"}
+{"prompt":"explain how vaccines work","expected":"simple","category":"factual-verbose"}
+{"prompt":"what is the electoral college and how does it work","expected":"simple","category":"factual-verbose"}
+{"prompt":"summarize the plot of the great gatsby","expected":"simple","category":"factual-verbose"}
+{"prompt":"what are the pros and cons of electric cars","expected":"simple","category":"factual-verbose"}
+{"prompt":"explain the difference between a virus and bacteria","expected":"simple","category":"factual-verbose"}
+{"prompt":"debug this React component that's not rendering properly:\n\n```jsx\nfunction UserProfile({ user }) {\n  const [loading, setLoading] = useState(true);\n  \n  useEffect(() => {\n    fetchUser(user.id).then(data => {\n      setUser(data);\n      setLoading(false);\n    });\n  }, []);\n  \n  if (loading) return <Spinner />;\n  return <div>{user.name}</div>;\n}\n```","expected":"complex","category":"code-debug"}
+{"prompt":"write a python script that scrapes product prices from amazon and stores them in a sqlite database with daily tracking","expected":"complex","category":"code-build"}
+{"prompt":"refactor this function to be more efficient and handle edge cases:\n\n```python\ndef find_pairs(arr, target):\n    result = []\n    for i in range(len(arr)):\n        for j in range(i+1, len(arr)):\n            if arr[i] + arr[j] == target:\n                result.append((arr[i], arr[j]))\n    return result\n```","expected":"complex","category":"code-refactor"}
+{"prompt":"check out my codebase for this project im working on and suggest improvements","expected":"complex","category":"code-review"}
+{"prompt":"build me a REST API in node.js with express that handles user authentication with JWT tokens, password hashing, and rate limiting","expected":"complex","category":"code-build"}
+{"prompt":"I'm getting this error: TypeError: Cannot read properties of undefined (reading 'map'). Here's my code:\n\n```javascript\nconst data = await fetch('/api/users');\nconst users = data.json();\nreturn users.map(u => u.name);\n```","expected":"complex","category":"code-debug"}
+{"prompt":"write a bash script that monitors disk usage across multiple servers via SSH, sends slack alerts when usage exceeds 80%, and logs results to a csv file","expected":"complex","category":"code-build"}
+{"prompt":"design a database schema for a multi-tenant SaaS application with role-based access control, audit logging, and soft deletes","expected":"complex","category":"code-architecture"}
+{"prompt":"implement a binary search tree in rust with insert, delete, search, and in-order traversal","expected":"complex","category":"code-build"}
+{"prompt":"review this SQL query for performance issues and suggest optimizations:\n\nSELECT u.*, COUNT(o.id) as order_count, SUM(o.total) as lifetime_value FROM users u LEFT JOIN orders o ON u.id = o.user_id WHERE u.created_at > '2024-01-01' GROUP BY u.id HAVING COUNT(o.id) > 5 ORDER BY lifetime_value DESC","expected":"complex","category":"code-review"}
+{"prompt":"write a comprehensive essay on the ethical implications of artificial general intelligence, considering perspectives from utilitarianism, deontological ethics, and virtue ethics","expected":"complex","category":"writing-deep"}
+{"prompt":"draft a professional cover letter for a senior software engineer position at a FAANG company, highlighting my experience with distributed systems and machine learning","expected":"complex","category":"writing-creative"}
+{"prompt":"write a short story about a time traveler who accidentally prevents their own birth","expected":"complex","category":"writing-creative"}
+{"prompt":"compose a persuasive argument for why remote work should become the default for knowledge workers, with counterarguments addressed","expected":"complex","category":"writing-deep"}
+{"prompt":"write a detailed technical blog post explaining how transformer architecture works, aimed at developers who understand basic neural networks","expected":"complex","category":"writing-deep"}
+{"prompt":"compare and contrast the economic policies of keynesian economics versus austrian economics, and analyze which framework better explains the 2008 financial crisis. consider monetary policy, fiscal stimulus, and regulatory approaches","expected":"complex","category":"analysis"}
+{"prompt":"analyze the second-order effects of universal basic income on labor markets, inflation, and social mobility in developed economies","expected":"complex","category":"analysis"}
+{"prompt":"I'm choosing between PostgreSQL and MongoDB for a new project. It's a social media platform with complex relationship queries, real-time feeds, and eventually 10M+ users. Help me make the right architectural decision with tradeoffs","expected":"complex","category":"analysis"}
+{"prompt":"evaluate the strategic implications of Apple's Vision Pro on the VR/AR market. Consider competitive positioning, developer ecosystem effects, and potential market disruption over the next 5 years","expected":"complex","category":"analysis"}
+{"prompt":"what are the game-theoretic implications of mutually assured destruction in nuclear deterrence, and how does the introduction of missile defense systems alter the equilibrium","expected":"complex","category":"analysis"}
+{"prompt":"prove that the square root of 2 is irrational","expected":"complex","category":"math-proof"}
+{"prompt":"solve this differential equation: dy/dx + 2xy = x*e^(-x²)","expected":"complex","category":"math-complex"}
+{"prompt":"derive the backpropagation algorithm for a 3-layer neural network with ReLU activation functions","expected":"complex","category":"math-complex"}
+{"prompt":"explain the math behind how large language models work, including attention mechanisms, softmax, and gradient descent","expected":"complex","category":"math-complex"}
+{"prompt":"What is ∫ e^(x²) dx and why can't it be expressed in elementary functions","expected":"complex","category":"math-complex"}
+{"prompt":"create a detailed meal plan for someone with celiac disease who is also trying to build muscle, including macro breakdowns","expected":"complex","category":"planning"}
+{"prompt":"design a 12-week training program for a beginner marathon runner who can currently run 5K","expected":"complex","category":"planning"}
+{"prompt":"help me create a business plan for a SaaS startup in the AI space, including market analysis, revenue projections, and go-to-market strategy","expected":"complex","category":"planning"}
+{"prompt":"what's a good recipe for chocolate chip cookies","expected":"simple","category":"factual"}
+{"prompt":"how do I reset my iphone","expected":"simple","category":"factual"}
+{"prompt":"what's the difference between affect and effect","expected":"simple","category":"factual"}
+{"prompt":"is coffee good or bad for you","expected":"simple","category":"factual-verbose"}
+{"prompt":"what are some fun things to do in new york city","expected":"simple","category":"factual"}
+{"prompt":"how do I tie a tie","expected":"simple","category":"factual"}
+{"prompt":"what's a good gift for a 30 year old man","expected":"simple","category":"factual"}
+{"prompt":"recommend me a good book similar to project hail mary","expected":"simple","category":"factual"}
+{"prompt":"what are the best hiking trails near ogden utah","expected":"simple","category":"factual"}
+{"prompt":"how long does it take to fly from new york to london","expected":"simple","category":"factual"}
+{"prompt":"what should I wear to a job interview","expected":"simple","category":"factual"}
+{"prompt":"fix the grammar in this sentence: Me and him went to the store yesterday and buyed some grocerys","expected":"simple","category":"editing-simple"}
+{"prompt":"rewrite this email to sound more professional: hey boss im gonna be late tomorrow cuz i got a dentist appointment","expected":"simple","category":"editing-simple"}
+{"prompt":"make this sentence shorter: In the event that you find yourself in a situation where you are unable to attend the meeting that has been scheduled for tomorrow afternoon","expected":"simple","category":"editing-simple"}
+{"prompt":"I have $50,000 in savings, $30,000 in student loans at 5.5% interest, and $8,000 in credit card debt at 22% interest. I make $75,000/year. Create a detailed debt payoff strategy and investment plan that maximizes my net worth over the next 10 years","expected":"complex","category":"planning"}
+{"prompt":"act as a senior software architect and review my system design for a real-time collaborative document editor similar to Google Docs. Here are the requirements: support 1000 concurrent editors, <100ms latency, conflict resolution, offline support, version history","expected":"complex","category":"code-architecture"}
+{"prompt":"write unit tests for this authentication module covering edge cases, error handling, and security vulnerabilities","expected":"complex","category":"code-build"}
+{"prompt":"roast me","expected":"simple","category":"casual"}
+{"prompt":"tell me a joke","expected":"simple","category":"casual"}
+{"prompt":"hey","expected":"simple","category":"casual"}
+{"prompt":"thanks","expected":"simple","category":"casual"}
+{"prompt":"what do you think about pineapple on pizza","expected":"simple","category":"casual"}
+{"prompt":"im bored what should I do","expected":"simple","category":"casual"}
+{"prompt":"good morning","expected":"simple","category":"casual"}
+{"prompt":"can you help me","expected":"simple","category":"casual"}
+{"prompt":"how are you today","expected":"simple","category":"casual"}
+{"prompt":"write me a quick 2 sentence bio for my twitter profile. I'm a software engineer who loves hiking","expected":"simple","category":"writing-simple"}
+{"prompt":"give me 5 name ideas for a coffee shop","expected":"simple","category":"writing-simple"}
+{"prompt":"write a one paragraph summary of this article","expected":"simple","category":"writing-simple"}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BYOK — Dashboard</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🔧 BYOK</h1>
+      <p class="subtitle">Bring Your Own Keys — Smart AI Router</p>
+    </header>
+
+    <nav>
+      <button class="tab active" data-tab="overview">Overview</button>
+      <button class="tab" data-tab="stack">My Stack</button>
+      <button class="tab" data-tab="models">Models</button>
+      <button class="tab" data-tab="test">Test</button>
+      <button class="tab" data-tab="settings">Settings</button>
+    </nav>
+
+    <!-- Overview -->
+    <section id="tab-overview" class="tab-content active">
+      <div class="stats-grid">
+        <div class="stat-card highlight">
+          <div class="stat-value" id="total-saved">$0.00</div>
+          <div class="stat-label">Total Saved</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="total-requests">0</div>
+          <div class="stat-label">Requests</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="total-tokens">0</div>
+          <div class="stat-label">Tokens</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="actual-cost">$0.00</div>
+          <div class="stat-label">Actual Cost</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Routing Breakdown</h2>
+        <div class="bar-chart" id="routing-chart"></div>
+      </div>
+
+      <div class="row">
+        <div class="card half">
+          <h2>By Provider</h2>
+          <table id="provider-table">
+            <thead><tr><th>Provider</th><th>Model</th><th>Requests</th><th>Cost</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="card half">
+          <h2>By Task Type</h2>
+          <table id="task-table">
+            <thead><tr><th>Task</th><th>Count</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="period-selector">
+        <button class="period active" data-period="all">All Time</button>
+        <button class="period" data-period="today">Today</button>
+        <button class="period" data-period="week">Week</button>
+        <button class="period" data-period="month">Month</button>
+      </div>
+    </section>
+
+    <!-- Stack -->
+    <section id="tab-stack" class="tab-content">
+      <div class="card">
+        <h2>Your Model Stack</h2>
+        <div id="stack-list"></div>
+      </div>
+      <div class="card">
+        <h2>Add Provider</h2>
+        <form id="add-provider-form">
+          <select id="add-provider">
+            <option value="">Select provider...</option>
+            <option value="anthropic">Anthropic (Claude)</option>
+            <option value="openai">OpenAI (GPT)</option>
+            <option value="google">Google (Gemini)</option>
+            <option value="groq">Groq (Free)</option>
+            <option value="deepseek">DeepSeek</option>
+            <option value="xai">xAI (Grok)</option>
+            <option value="mistral">Mistral</option>
+          </select>
+          <input type="password" id="add-key" placeholder="API key" autocomplete="off">
+          <button type="submit">Add</button>
+        </form>
+        <p class="note">Keys are stored locally and never leave your machine.</p>
+      </div>
+    </section>
+
+    <!-- Models -->
+    <section id="tab-models" class="tab-content">
+      <div class="card">
+        <h2>All Available Models</h2>
+        <div id="models-list"></div>
+      </div>
+    </section>
+
+    <!-- Test -->
+    <section id="tab-test" class="tab-content">
+      <div class="card">
+        <h2>Test Classifier</h2>
+        <form id="test-form">
+          <textarea id="test-prompt" placeholder="Type a prompt to see how it would be classified and routed..." rows="3"></textarea>
+          <button type="submit">Classify</button>
+        </form>
+        <div id="test-result" class="hidden"></div>
+      </div>
+    </section>
+
+    <!-- Settings -->
+    <section id="tab-settings" class="tab-content">
+      <div class="card">
+        <h2>Preferences</h2>
+        <div id="settings-form">
+          <label><input type="checkbox" id="pref-conservative" checked> Conservative routing (when unsure, use premium)</label>
+          <label><input type="checkbox" id="pref-fallback" checked> Fallback on error (try another provider if one fails)</label>
+          <div class="setting-row">
+            <label for="pref-strategy">Strategy:</label>
+            <select id="pref-strategy">
+              <option value="cost-optimize">Cost Optimize</option>
+              <option value="quality-first">Quality First</option>
+            </select>
+          </div>
+          <button id="save-settings">Save</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Proxy Status</h2>
+        <div id="proxy-status">Checking...</div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

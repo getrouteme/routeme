@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to RouteMe</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0a0a0a;
+      color: #e5e5e5;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 60px 20px;
+    }
+    .container { max-width: 680px; width: 100%; }
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+    .subtitle {
+      color: #888;
+      font-size: 1.1rem;
+      margin-bottom: 40px;
+    }
+
+    /* Audience tabs */
+    .audience-tabs {
+      display: flex;
+      gap: 0;
+      margin-bottom: 36px;
+      border-bottom: 1px solid #262640;
+    }
+    .tab {
+      padding: 12px 24px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #666;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s;
+    }
+    .tab:hover { color: #aaa; }
+    .tab.active {
+      color: #4ade80;
+      border-bottom-color: #4ade80;
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .step {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 32px;
+      align-items: flex-start;
+    }
+    .step-num {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #1a1a2e;
+      border: 1px solid #333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #4ade80;
+    }
+    .step-content h3 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .step-content p {
+      color: #999;
+      line-height: 1.6;
+      font-size: 0.93rem;
+    }
+    .sites {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .site-tag {
+      background: #1a1a2e;
+      border: 1px solid #262640;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      color: #b0b0d0;
+    }
+    .highlight-box {
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin: 32px 0;
+    }
+    .privacy-box {
+      background: #0d1f0d;
+      border: 1px solid #1a3a1a;
+    }
+    .privacy-box h3 {
+      color: #4ade80;
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+    .privacy-box p {
+      color: #8acea8;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+    .free-box {
+      background: #0d1520;
+      border: 1px solid #1a2a3a;
+    }
+    .free-box h3 {
+      color: #60a5fa;
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+    .free-box p {
+      color: #8ab4d8;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    /* Features grid */
+    .features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .feature {
+      background: #111;
+      border: 1px solid #222;
+      border-radius: 10px;
+      padding: 18px;
+    }
+    .feature .icon { font-size: 1.3rem; margin-bottom: 8px; }
+    .feature h4 { font-size: 0.95rem; color: #fff; margin-bottom: 4px; }
+    .feature p { font-size: 0.85rem; color: #888; line-height: 1.5; }
+
+    .cta {
+      margin-top: 44px;
+      text-align: center;
+    }
+    .cta p {
+      color: #666;
+      font-size: 0.9rem;
+      margin-top: 12px;
+    }
+    .btn {
+      display: inline-block;
+      background: #4ade80;
+      color: #000;
+      padding: 12px 32px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: #22c55e; }
+    .btn-secondary {
+      background: #1a1a2e;
+      color: #4ade80;
+      border: 1px solid #4ade80;
+      display: inline-block;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .btn-secondary:hover { background: #222240; }
+    .btn-outline {
+      background: transparent;
+      color: #e5e5e5;
+      border: 1px solid #444;
+    }
+    .btn-outline:hover { background: #1a1a2e; border-color: #666; }
+    .connect-box {
+      background: #14111f;
+      border: 1px solid #2a2540;
+    }
+    .connect-box h3 { color: #c084fc; margin-bottom: 8px; font-size: 1rem; }
+    .connect-box p { color: #a088c0; font-size: 0.9rem; line-height: 1.6; }
+
+    .supported-label {
+      color: #666;
+      font-size: 0.85rem;
+      margin-bottom: 10px;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to RouteMe ⚡</h1>
+    <p class="subtitle">Use every free AI as one. Never wait, never lose your conversation.</p>
+
+    <div class="audience-tabs">
+      <div class="tab active" data-tab="free">I use free AI</div>
+      <div class="tab" data-tab="paid">I pay for AI</div>
+    </div>
+
+    <!-- FREE USERS -->
+    <div class="tab-panel active" id="panel-free">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h3>Use AI like you already do</h3>
+          <p>Go to ChatGPT, Gemini, or any AI you normally use. RouteMe works quietly in the background — you don't need to do anything different.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h3>Got cut off? Keep going.</h3>
+          <p>When an AI says you've used too much, RouteMe offers to switch you to another one — instantly. No need to open a new site or start over.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h3>Your conversation comes with you</h3>
+          <p>RouteMe brings your conversation to the next AI so you can pick up right where you left off. No copy-pasting, no repeating yourself.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-content">
+          <h3>It picks the best one for you</h3>
+          <p>Some AIs are better at code, some at writing, some at answering questions. RouteMe knows the difference and picks the right one based on what you're asking.</p>
+        </div>
+      </div>
+
+      <div class="free-box highlight-box">
+        <h3>💡 Why does this matter?</h3>
+        <p>Free AI has limits — you can only send so many messages before you have to wait. Instead of sitting around, RouteMe lets you keep working by switching between 12 different AIs. All free, all connected.</p>
+      </div>
+    </div>
+
+    <!-- PAID USERS -->
+    <div class="tab-panel" id="panel-paid">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h3>Use AI like you already do</h3>
+          <p>Keep chatting on Claude, ChatGPT, or whichever AI you pay for. RouteMe watches quietly in the background.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h3>Save your paid messages for when it matters</h3>
+          <p>When your question is simple enough for a free AI to handle — and you're not in the middle of a conversation — RouteMe lets you know. Complex stuff stays on your paid model.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h3>One click to switch (or ignore)</h3>
+          <p>Click the suggestion to try the free option with your question ready to go. Or dismiss it — RouteMe won't bother you again for that session.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-content">
+          <h3>See what you've saved</h3>
+          <p>Click the RouteMe icon in your toolbar to see how many paid messages you've saved. Daily and total counts.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shared features -->
+    <div class="features">
+      <div class="feature">
+        <div class="icon">🧠</div>
+        <h4>Knows when to stay quiet</h4>
+        <p>If you're in the middle of a conversation, RouteMe won't interrupt. It only suggests switching when it makes sense.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">⚡</div>
+        <h4>Catches rate limits</h4>
+        <p>Knows the moment you've been cut off and immediately offers another option.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">🔄</div>
+        <h4>Moves your conversation</h4>
+        <p>Brings what you've been talking about to the next AI. No starting over.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">📋</div>
+        <h4>Saves your message</h4>
+        <p>If you'd rather wait, RouteMe holds your message and sends it automatically when the limit resets.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">⏸️</div>
+        <h4>Pause anytime</h4>
+        <p>One click to turn RouteMe off. It stays out of the way until you want it back.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">💰</div>
+        <h4>Track your savings</h4>
+        <p>See how much you've saved in the toolbar. Daily and total counts.</p>
+      </div>
+    </div>
+
+    <div class="privacy-box highlight-box">
+      <h3>🔒 Your stuff stays on your device</h3>
+      <p>RouteMe doesn't collect anything. Your conversations, your data, everything stays in your browser. No accounts, no tracking, no servers. We never see any of it.</p>
+    </div>
+
+    <p class="supported-label">Works with</p>
+    <div class="sites">
+      <span class="site-tag">ChatGPT</span>
+      <span class="site-tag">Gemini</span>
+      <span class="site-tag">Claude</span>
+      <span class="site-tag">Grok</span>
+      <span class="site-tag">Perplexity</span>
+      <span class="site-tag">Groq</span>
+      <span class="site-tag">DeepSeek</span>
+      <span class="site-tag">Mistral</span>
+      <span class="site-tag">Copilot</span>
+      <span class="site-tag">Meta AI</span>
+      <span class="site-tag">HuggingChat</span>
+      <span class="site-tag">Duck.ai</span>
+    </div>
+
+    <div class="connect-box highlight-box">
+      <h3>🔑 Want your conversation to follow you automatically?</h3>
+      <p>RouteMe works right away for switching between AIs. But if you want it to automatically bring your conversation with you, you'll need to connect a free account (takes 30 seconds).</p>
+      <p style="margin-top: 10px;">This is totally optional — RouteMe is useful without it.</p>
+      <a href="#" class="btn btn-secondary" id="open-popup-btn" style="margin-top: 16px;">Set up in extension settings →</a>
+    </div>
+
+    <div class="cta">
+      <p style="color: #999; font-size: 0.95rem; margin-bottom: 12px;">RouteMe is already running. Just go use AI like normal.</p>
+      <a href="https://routeme.live" class="btn btn-outline">Learn more at routeme.live</a>
+      <p>Setup guides, tips, and more.</p>
+    </div>
+  </div>
+
+  <script src="welcome.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — RouteMe</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .policy { max-width: 720px; margin: 0 auto; padding: 120px 24px 80px; }
+    .policy h1 { font-size: 32px; margin-bottom: 8px; }
+    .policy .date { color: var(--text-dim); font-size: 14px; margin-bottom: 32px; }
+    .policy h2 { font-size: 20px; margin-top: 32px; margin-bottom: 12px; }
+    .policy p, .policy li { color: var(--text-dim); font-size: 15px; line-height: 1.7; margin-bottom: 12px; }
+    .policy ul { padding-left: 20px; margin-bottom: 16px; }
+    .policy a { color: var(--accent); text-decoration: none; }
+    .policy a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="/" class="logo"><img src="icon.svg" alt="RouteMe" width="24" height="24" style="vertical-align: middle; margin-right: 6px;"><span>RouteMe</span></a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="policy">
+    <h1>Privacy Policy</h1>
+    <p class="date">Last updated: March 3, 2026</p>
+
+    <h2>Overview</h2>
+    <p>RouteMe is a Chrome browser extension that classifies AI prompts locally and suggests optimal model routing. This policy explains what data we collect (almost nothing) and how the extension works.</p>
+
+    <h2>Data We Collect</h2>
+    <p><strong>None.</strong> RouteMe has no backend servers, no analytics, no telemetry, and no tracking. We do not collect, store, transmit, or process any user data whatsoever.</p>
+
+    <h2>Data Stored Locally on Your Device</h2>
+    <p>The extension stores the following data in Chrome's local storage (<code>chrome.storage.local</code>), which never leaves your device:</p>
+    <ul>
+      <li><strong>API Keys:</strong> Encrypted with XOR using a key derived from your extension installation ID. Used to authenticate directly with AI providers from your browser.</li>
+      <li><strong>Usage Statistics:</strong> Per-model daily message counts, estimated savings, and message logs. Used to track rate limits and show savings estimates.</li>
+      <li><strong>Queue Data:</strong> If you queue a prompt during a rate limit, the prompt text is stored temporarily until it can be submitted.</li>
+      <li><strong>Transfer Data:</strong> When routing between models, your prompt text is briefly stored in local storage to enable cross-site paste.</li>
+    </ul>
+
+    <h2>How Prompt Classification Works</h2>
+    <p>All prompt classification happens entirely within your browser using JavaScript pattern matching and heuristics. Your prompt text is <strong>never sent to any RouteMe server</strong> because no such server exists. The classifier runs locally as part of the content script.</p>
+
+    <h2>Communication with AI Providers</h2>
+    <p>The extension communicates with AI provider APIs (e.g., Google Gemini, Groq, OpenAI) only in two scenarios:</p>
+    <ul>
+      <li><strong>Context Migration:</strong> When you explicitly choose to migrate a conversation to another model, the extension calls a free model's API to compact the conversation summary. This uses your own API key.</li>
+      <li><strong>Normal Browsing:</strong> When you visit an AI provider's website (e.g., claude.ai, chatgpt.com), the extension's content script runs on those pages to monitor your input and suggest routing.</li>
+    </ul>
+    <p>In both cases, the communication is between your browser and the AI provider directly — RouteMe has no intermediary server.</p>
+
+    <h2>Permissions</h2>
+    <p>The extension requests the following Chrome permissions:</p>
+    <ul>
+      <li><strong>storage:</strong> To store your encrypted API keys, usage stats, and queue data locally.</li>
+      <li><strong>activeTab / tabs:</strong> To detect which AI provider site you're currently on and inject the content script.</li>
+      <li><strong>Host permissions (AI provider domains):</strong> To run content scripts on supported AI provider websites for input monitoring and routing.</li>
+    </ul>
+
+    <h2>Third-Party Services</h2>
+    <p>RouteMe does not use any third-party analytics, advertising, or tracking services. The only third-party communication is with AI providers you explicitly configure and use.</p>
+
+    <h2>Data Deletion</h2>
+    <p>Uninstalling the extension removes all locally stored data. You can also clear extension data at any time via Chrome's settings (chrome://extensions → RouteMe → Details → Clear data).</p>
+
+    <h2>Children's Privacy</h2>
+    <p>RouteMe does not knowingly collect any data from anyone, including children under 13.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this policy if the extension's functionality changes. Material changes will be noted in the extension's changelog and on this page.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy? Reach us at <a href="https://x.com/getrouteme" target="_blank" rel="noopener">@getrouteme on Twitter</a> or open an issue on <a href="https://github.com/getrouteme" target="_blank" rel="noopener">GitHub</a>.</p>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><img src="icon.svg" alt="RouteMe" width="20" height="20" style="vertical-align: middle; margin-right: 6px;">RouteMe</div>
+      <div class="footer-links">
+        <a href="https://x.com/getrouteme" target="_blank" rel="noopener">Twitter</a>
+        <a href="https://github.com/getrouteme" target="_blank" rel="noopener">GitHub</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+      <div class="footer-copy">© 2026 RouteMe. Open source under MIT license.</div>
+    </div>
+  </footer>
+</body>
+</html>
